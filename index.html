@@ -140,7 +140,7 @@ footer a,footer button{display:inline-flex;align-items:center;justify-content:ce
 @media(max-width:760px){.follow,.sort,.clouds,.chips button{min-height:38px}.pill button{min-height:38px;padding:6px 10px}.read{min-height:42px;padding:9px 16px}footer a,footer button{min-height:38px;padding:6px 5px;font-size:12.5px}}
 @media(prefers-reduced-motion:reduce){button,a{transition:none!important}.follow:hover,.btn:hover,.read:hover,footer button:hover,.sort:hover,.clouds:hover,.navitem:hover,.comm:hover,.pop:hover,.share-opt:hover{transform:none}}
 
-</style><style id="ux-plus">:focus-visible{outline:3px solid #ffb000;outline-offset:2px;border-radius:8px}
+</style><style id="ux-plus">.greet{color:var(--mut);font-size:13.5px;line-height:1.5;margin:2px 2px 10px;padding:8px 12px;background:rgba(255,176,0,.06);border:1px solid rgba(255,176,0,.18);border-radius:12px}:focus-visible{outline:3px solid #ffb000;outline-offset:2px;border-radius:8px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:smooth}.skip{position:fixed;left:12px;top:-60px;z-index:99;background:#ffb000;color:#0e1113;padding:10px 16px;border-radius:999px;font-weight:800}.skip:focus{top:12px}
 .trustline{border-top:1px solid #343536;margin-top:28px;padding-top:16px;color:#9aa0a3;font-size:14px;line-height:1.7}.trustline a{color:#ffb000;font-weight:700}
@@ -164,6 +164,7 @@ html{scroll-behavior:smooth}.skip{position:fixed;left:12px;top:-60px;z-index:99;
 </aside>
 
 <section class="feedcol">
+<p class="greet" id="saudacao" hidden></p>
 <div class="sortbar">
 <button class="sort on" id="sort-alta" onclick="setTab('alta')">🔥 Em alta ▾</button>
 <button class="sort" id="sort-novos" onclick="setTab('novos')">🆕 Novos</button>
@@ -180,6 +181,7 @@ html{scroll-behavior:smooth}.skip{position:fixed;left:12px;top:-60px;z-index:99;
 <p class="small" id="pollmsg">Resposta só neste aparelho. Nenhum número inventado.</p></div>
 <div class="panel" id="voltar-panel"><h3>📌 Volte fácil</h3>
 <p class="small" id="continue-reading" hidden></p>
+<p class="small" id="visitas-contagem" hidden></p>
 <button class="btn" id="install-btn" hidden style="border:0;cursor:pointer;width:100%">📲 Adicionar à tela inicial</button>
 <p class="small">Sem cadastro e sem spam: salve a página, siga no Instagram ou receba pelo <a href="rss.xml" style="color:#ffb000;font-weight:700">RSS</a>.</p>
 <p class="small"><a href="sobre/" style="color:#ffb000;font-weight:700">Sobre e como trabalho</a> · <a href="privacidade/" style="color:#ffb000;font-weight:700">Privacidade</a></p></div>
@@ -398,4 +400,30 @@ const poll=localStorage.getItem('enquete-ia-whatsapp');if(poll)document.querySel
 let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;document.getElementById('install-btn').hidden=false});
 document.getElementById('install-btn').onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;document.getElementById('install-btn').hidden=true};
 })();
-</script></body></html>
+</script><script id="visitas-saudacao">(function(){try{
+var agora=new Date(),hoje=agora.getFullYear()+'-'+String(agora.getMonth()+1).padStart(2,'0')+'-'+String(agora.getDate()).padStart(2,'0'),info=null;
+try{info=JSON.parse(localStorage.getItem('visitas-aparelho')||'null')}catch(e){}
+var primeira=!info||!info.n,contada=false,gap=0;
+if(primeira)info={n:0,primeira:hoje,ultima:null};
+try{contada=sessionStorage.getItem('visita-contada')==='1'}catch(e){}
+if(!contada){
+  if(info.ultima)gap=Math.max(0,Math.round((new Date(hoje)-new Date(String(info.ultima).slice(0,10)))/864e5));
+  info.n=(info.n||0)+1;info.ultima=hoje;
+  try{localStorage.setItem('visitas-aparelho',JSON.stringify(info));sessionStorage.setItem('visita-contada','1')}catch(e){}
+}
+var h=agora.getHours();
+var ola=h<5?'Boa madrugada 🌙':h<12?'Bom dia ☀️':h<18?'Boa tarde 🌤️':'Boa noite 🌙';
+var msg;
+if(primeira)msg=ola+'! 👋 Primeira vez por aqui? Comece pelas notícias quentes e salve o que for útil para você.';
+else if(gap>=7)msg=ola+'! Que bom te ver de volta 👊 Faz '+gap+' dias — tem matéria nova esperando você.';
+else if(gap>=2)msg=ola+'! Que bom te ver de volta 👊 Faz '+gap+' dias — olha o que saiu de novo.';
+else if(gap===1)msg=ola+'! Voltou no dia seguinte, gostei 👊 Tem novidade esperando você.';
+else if(info.n>=10)msg=ola+'! 👊 Visita nº '+info.n+' neste aparelho — você já é de casa.';
+else if(info.n>=3)msg=ola+'! 👋 Visita nº '+info.n+' por aqui. Bora ver o que saiu de novo?';
+else msg=ola+'! 👋 Bom te ver de novo. Tem notícia quente e passo a passo esperando você.';
+if(h<5&&!primeira)msg+=' Notícia quente não dorme 😄';
+try{var salvos=JSON.parse(localStorage.getItem('salvos')||'[]');if(salvos.length)msg+=' Você tem '+salvos.length+(salvos.length===1?' matéria salva':' matérias salvas')+' neste aparelho 🔖'}catch(e){}
+var g=document.getElementById('saudacao');if(g){g.textContent=msg;g.hidden=false}
+var c=document.getElementById('visitas-contagem');
+if(c){c.textContent='👀 Suas visitas neste aparelho: '+info.n+' · contagem discreta, fica só aqui, sem rastreio.';c.hidden=false}
+}catch(e){}})();</script></body></html>
