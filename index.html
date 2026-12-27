@@ -19,6 +19,8 @@ header{position:fixed;inset:0 0 auto;height:56px;background:var(--card);border-b
 .searchbox:hover,.searchbox:focus-within{border-color:var(--line);background:var(--card)}
 .searchbox input{flex:1;background:none;border:0;outline:0;color:var(--txt);padding:10px 0;font:inherit}
 .follow{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);color:#fff;border-radius:999px;padding:9px 16px;font-weight:700;white-space:nowrap}
+.clouds{background:var(--field);border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:700;white-space:nowrap}
+.clouds:hover{background:#2a2415}
 /* ===== grade 3 colunas ===== */
 .wrap{max-width:1320px;margin:auto;display:grid;grid-template-columns:248px minmax(0,1fr) 320px;gap:0;padding:0 16px}
 .left{position:sticky;top:56px;height:calc(100vh - 126px);overflow:auto;border-right:1px solid var(--line);padding:16px 14px 16px 2px}
@@ -82,12 +84,13 @@ article p,article li{line-height:1.7;font-size:17px}
 .chips button{white-space:nowrap;background:var(--field);border-radius:999px;padding:7px 13px;font-weight:700}
 .chips button.on{background:var(--orange);color:#fff}
 @media(max-width:1080px){.wrap{grid-template-columns:220px minmax(0,1fr)}.right{display:none}}
-@media(max-width:760px){body{padding-bottom:46px}.wrap{grid-template-columns:1fr;padding:0 8px}.left{display:none}.chips{display:flex}.logo span{display:none}.feedcol{padding:12px 6px}.follow{padding:8px 12px}footer{padding:5px 6px;gap:5px;flex-wrap:nowrap}footer a{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:760px){body{padding-bottom:46px}.wrap{grid-template-columns:1fr;padding:0 8px}.left{display:none}.chips{display:flex}.logo span{display:none}.feedcol{padding:12px 6px}header{gap:7px;padding:0 8px}.searchbox{min-width:0;padding:0 10px}.clouds{padding:5px 8px;font-size:12px}.follow{padding:7px 10px;font-size:0}.follow::after{content:"Seguir";font-size:13px}footer{padding:5px 6px;gap:5px;flex-wrap:nowrap}footer a{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 </style></head><body>
 <header>
 <button class="burger" aria-label="Menu">☰</button>
 <a class="logo" href="#" onclick="showHome(event)"><img src="avatar.jpg" alt="Foto de Andre Ricardo"><span>oficialandrericardo</span></a>
 <label class="searchbox">🔍<input id="q" type="search" placeholder="Buscar no oficialandrericardo" aria-label="Buscar no site" oninput="filterCards()"></label>
+<a class="clouds" href="https://muse.ai/s/32-nuvens-gratis-oficialandrericardo-xgxm6xrxunxabmxry/hUHtUagZLpxBbdADUBdkijyOzZrh1VlV1-MaZzEy-iE" target="_blank" rel="noopener">☁️ 32 nuvens grátis</a>
 <a class="follow" href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">Seguir no Instagram</a>
 </header>
 
