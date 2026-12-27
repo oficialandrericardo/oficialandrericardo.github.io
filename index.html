@@ -261,8 +261,10 @@ document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);retur
 <h2>${p.t}</h2><p>${p.r}</p>${p.src?`<p class="small"><a href="${p.src}" target="_blank" rel="noopener">Ver fonte conferida ↗</a></p>`:''}
 ${actionBar(p.t,p.open,p.slug)}</div>`}).join('');
 document.getElementById('none').hidden=list.length>0}
-function setComm(c){active=c;renderComms();renderFeed();scrollTo(0,0)}
-function filterCards(){renderFeed();const v=document.getElementById('q').value.trim();history.replaceState(history.state,'',v?'?q='+encodeURIComponent(v):location.pathname)}
+function homeUrl(){const p=new URLSearchParams(location.search);if(active=="Todas")p.delete('tema');else p.set('tema',active);const v=document.getElementById('q').value.trim();if(v)p.set('q',v);else p.delete('q');const s=p.toString();return location.pathname+(s?'?'+s:'')}
+function homeState(){return{oficialAndreHome:true,comm:active}}
+function setComm(c){if(c===active){scrollTo(0,0);return}active=c;renderComms();renderFeed();history.pushState(homeState(),'',homeUrl());scrollTo(0,0)}
+function filterCards(){renderFeed();history.replaceState(Object.assign({},history.state,homeState()),'',homeUrl())}
 function quickQ(v){document.getElementById('q').value=v;filterCards()}
 function setTab(t){document.getElementById('sort-alta').classList.toggle('on',t=='alta');document.getElementById('sort-novos').classList.toggle('on',t=='novos');renderFeed()}
 function votePost(el,dir){const bar=el.closest('.pill');const was=el.classList.contains(dir+'-on');
@@ -272,10 +274,10 @@ function savedList(){try{return JSON.parse(localStorage.getItem('salvos')||'[]')
 function isSaved(slug){return savedList().includes(slug)}
 function savePost(el,slug){let l=savedList();const on=l.includes(slug);l=on?l.filter(x=>x!==slug):[...l,slug];try{localStorage.setItem('salvos',JSON.stringify(l))}catch(e){}el.textContent=on?'🔖 Salvar':'✅ Salvo'}
 function votePoll(el){document.querySelectorAll('.poll button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel');document.getElementById('pollmsg').textContent='Obrigado! Sua resposta ficou só neste aparelho.';try{localStorage.setItem('enquete-ia-whatsapp',el.textContent)}catch(e){}}
-let previewHistory=false;function openArt(fromHistory){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0);if(!fromHistory&&!previewHistory){history.pushState({oficialAndrePreview:true},'',location.pathname+location.search+'#artigo');previewHistory=true}}
+let previewHistory=false;function openArt(fromHistory){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0);if(!fromHistory&&!previewHistory){history.pushState({oficialAndrePreview:true,comm:active},'',location.pathname+location.search+'#artigo');previewHistory=true}}
 function closePreview(){document.getElementById('home').style.display='grid';document.querySelector('.chips').style.display='';document.getElementById('artigo').classList.remove('open');previewHistory=false;scrollTo(0,0)}
 function showHome(e){if(e)e.preventDefault();if(previewHistory){history.back();return}closePreview()}
-addEventListener('popstate',function(e){if(e.state&&e.state.oficialAndrePreview){previewHistory=true;openArt(true)}else if(previewHistory){closePreview()}})
+addEventListener('popstate',function(e){if(e.state&&e.state.oficialAndrePreview){previewHistory=true;openArt(true);return}if(previewHistory)closePreview();const p=new URLSearchParams(location.search);const c=(e.state&&e.state.comm)||p.get('tema')||'Todas';active=(c=='Todas'||comms.some(x=>x.n===c))?c:'Todas';document.getElementById('q').value=p.get('q')||'';renderComms();renderFeed();scrollTo(0,0)})
 const SITE='https://oficialandrericardo.github.io/';
 let shareData={title:'oficialandrericardo',url:'https://oficialandrericardo.github.io/'};
 function shareText(){return '🤯 '+shareData.title+'\nSegue @oficialandrericardo 👊'}
@@ -330,6 +332,7 @@ async function shareTo(where){
 
 document.getElementById('cmds').innerHTML=cmds.map((c,i)=>`<div class="cmd"><button class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.nextElementSibling.textContent);this.textContent='Copiado ✅'">Copiar</button><b>${i+1}. ${c[0]}</b><p style="margin:8px 0 0">“${c[1]}”</p></div>`).join('');
 document.getElementById('art-actions').innerHTML=actionBar('7 comandos da IA do WhatsApp que economizam seu tempo',false,'comandos-ia-whatsapp').replace('Em produção','Compartilhar no Instagram').replace('disabled','onclick="window.open(\'https://www.instagram.com/oficialandrericardo\',\'_blank\')"');
+(function(){const p=new URLSearchParams(location.search);const c=p.get('tema');if(c&&comms.some(x=>x.n===c))active=c;const q=p.get('q');if(q)document.getElementById('q').value=q;history.replaceState(homeState(),'',homeUrl())})();
 renderComms();renderFeed();
 </script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script><script>
 (function(){const q=new URLSearchParams(location.search).get('q');if(q){document.getElementById('q').value=q;renderFeed()}
