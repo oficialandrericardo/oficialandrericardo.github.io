@@ -93,6 +93,21 @@ article p,article li{line-height:1.7;font-size:17px}
 
 footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#fff;border-radius:999px;padding:6px 12px;font-weight:800;white-space:nowrap;flex:0 1 auto;min-width:0}
 @media(max-width:760px){footer button{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;overflow:hidden;text-overflow:ellipsis}}
+
+.share-pop{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;display:none;align-items:flex-end;justify-content:center}
+.share-pop.open{display:flex}
+.share-sheet{background:#181c1f;border:1px solid #343536;border-bottom:0;border-radius:24px 24px 0 0;width:min(540px,100%);padding:14px 18px calc(18px + env(safe-area-inset-bottom));color:#d7dadc;box-shadow:0 -12px 40px rgba(0,0,0,.5);animation:shareUp .22s ease-out}
+@keyframes shareUp{from{transform:translateY(36px);opacity:.4}to{transform:none;opacity:1}}
+.share-grab{width:44px;height:5px;border-radius:99px;background:#4a5055;margin:0 auto 12px}
+.share-sheet h3{font-family:Oxanium,sans-serif;margin:0 0 4px;font-size:20px;text-align:center}
+.share-sheet p{margin:0 0 16px;text-align:center;color:#9aa0a3;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.share-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.share-opt{display:flex;flex-direction:column;align-items:center;gap:7px;background:#1f2428;border:1px solid #343536;border-radius:16px;padding:14px 6px;color:#d7dadc;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.share-opt:active{transform:scale(.97)}
+.share-ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff}
+.share-cancel{width:100%;margin-top:12px;background:#242a2e;border:0;border-radius:999px;padding:12px;color:#d7dadc;font:inherit;font-weight:800;cursor:pointer}
+.share-toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,16px);background:#d7dadc;color:#0e1113;border-radius:999px;padding:10px 16px;font-weight:800;z-index:90;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+.share-toast.show{opacity:1;transform:translate(-50%,0)}
 </style></head><body>
 <header>
 <a class="logo" href="#" onclick="showHome(event)"><img src="avatar.jpg" alt="Foto de Andre Ricardo"><span>oficialandrericardo</span></a>
@@ -149,7 +164,7 @@ footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#f
 <a href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">📷 Instagram</a>
 <a href="https://youtube.com/@oficialandrericardoyt" target="_blank" rel="noopener">▶️ YouTube</a>
 <a href="https://br.linkedin.com/in/oficialandrericardo" target="_blank" rel="noopener">💼 LinkedIn</a>
-<button onclick="shareStories()" aria-label="Stories">Stories</button>
+<button onclick="openShare()" aria-label="Compartilhar">Compartilhar</button>
 </footer>
 <script>
 const comms=[
@@ -185,8 +200,7 @@ return `<div class="actions">
 <span class="pill" role="group" aria-label="Votar">
 <button class="vote" aria-label="Voto positivo" onclick="votePost(this,'up')">▲</button><span class="sep"></span><button class="vote" aria-label="Voto contrário" onclick="votePost(this,'down')">▼</button></span>
 <span class="pill"><button onclick="${open?'openArt()':''}" aria-label="Comentários">💬 Comentar</button></span>
-<span class="pill"><button onclick="shareStories('${title}','${slug}')">Stories</button></span>
-<span class="pill"><button onclick="shareArt('${title}')">↗ Compartilhar</button></span>
+<span class="pill"><button onclick="openShare('${title}','${slug}')">↗ Compartilhar</button></span>
 <span class="pill"><button onclick="savePost(this)">🔖 Salvar</button></span>
 ${open?`<a class="read" href="${slug}/">Ler e fazer</a>`:`<button class="read" disabled>Em produção</button>`}
 </div>`}
@@ -214,22 +228,58 @@ function votePoll(el){document.querySelectorAll('.poll button').forEach(b=>b.cla
 function openArt(){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0)}
 function showHome(e){e.preventDefault();document.getElementById('home').style.display='grid';document.querySelector('.chips').style.display='';document.getElementById('artigo').classList.remove('open');scrollTo(0,0)}
 const SITE='https://oficialandrericardo.github.io/';
-function shareUrl(slug){return (slug?SITE+slug+'/':SITE)+'?utm_source=stories&utm_medium=share&utm_campaign=divulgar'}
-function shareText(t){return '🤯 '+(t||'Conteúdo novo toda hora: dicas de celular, IA e segurança passo a passo')+'\nSegue @oficialandrericardo 👊'}
-async function shareStories(t,slug){
- const url=shareUrl(slug), text=shareText(t);
- // 1) Melhor caminho no celular: manda a arte pronta + texto (a pessoa escolhe Instagram > Seu story)
- try{
-   const r=await fetch('stories-site.webp'); const b=await r.blob();
-   const file=new File([b],'oficialandrericardo-stories.webp',{type:b.type||'image/webp'});
-   if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'oficialandrericardo',text:text+'\n'+url,url});return}
- }catch(e){if(e&&e.name==='AbortError')return}
- // 2) Compartilhamento nativo só texto+link
- if(navigator.share){try{await navigator.share({title:t||'oficialandrericardo',text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
- alert('Abra no celular e toque em Stories para compartilhar 👊');
+let shareData={title:'oficialandrericardo',url:'https://oficialandrericardo.github.io/'};
+function shareText(){return '🤯 '+shareData.title+'\nSegue @oficialandrericardo 👊'}
+function ensureSharePop(){
+ if(document.getElementById('share-pop'))return;
+ const d=document.createElement('div');d.id='share-pop';d.className='share-pop';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Compartilhar');
+ d.innerHTML=`<div class="share-sheet"><div class="share-grab"></div><h3>Compartilhar</h3><p id="share-title"></p><div class="share-grid">
+ <button class="share-opt" onclick="shareTo('instagram')"><span class="share-ic" style="background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf)">📷</span>Instagram</button>
+ <button class="share-opt" onclick="shareTo('whatsapp')"><span class="share-ic" style="background:#25d366">💬</span>WhatsApp</button>
+ <button class="share-opt" onclick="shareTo('x')"><span class="share-ic" style="background:#000;border:1px solid #555">𝕏</span>X</button>
+ <button class="share-opt" onclick="shareTo('facebook')"><span class="share-ic" style="background:#1877f2">f</span>Facebook</button>
+ <button class="share-opt" onclick="shareTo('telegram')"><span class="share-ic" style="background:#229ed9">✈️</span>Telegram</button>
+ <button class="share-opt" onclick="shareTo('copy')"><span class="share-ic" style="background:#ff4500">🔗</span>Copiar link</button>
+ </div><button class="share-cancel" onclick="closeShare()">Cancelar</button></div>`;
+ d.addEventListener('click',e=>{if(e.target===d)closeShare()});
+ document.body.appendChild(d);
+ const t=document.createElement('div');t.id='share-toast';t.className='share-toast';document.body.appendChild(t);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeShare()});
 }
-async function shareArt(t){return shareStories(t)}
+function openShare(title,slug){
+ ensureSharePop();
+ const c=document.querySelector('link[rel=canonical]');
+ const base=slug?('https://oficialandrericardo.github.io/'+slug+'/'):(c?c.href:location.href.split('?')[0]);
+ shareData={title:title||document.title.split(' | ')[0].split(' — ')[0],url:base+'?utm_source=compartilhar&utm_medium=share&utm_campaign=divulgar'};
+ document.getElementById('share-title').textContent=shareData.title;
+ document.getElementById('share-pop').classList.add('open');
+}
+function closeShare(){const d=document.getElementById('share-pop');if(d)d.classList.remove('open')}
+function shareToast(msg){ensureSharePop();const t=document.getElementById('share-toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
+async function copyShareLink(){
+ try{await navigator.clipboard.writeText(shareData.url);return true}catch(e){}
+ const ta=document.createElement('textarea');ta.value=shareData.url;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();
+ let ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();return ok;
+}
+async function shareTo(where){
+ const text=shareText(),url=shareData.url,e=encodeURIComponent;
+ if(where==='copy'){closeShare();shareToast(await copyShareLink()?'Link copiado ✅':'Não consegui copiar 😕');return}
+ if(where==='instagram'){
+   closeShare();
+   try{const r=await fetch('stories-site.webp');const b=await r.blob();const file=new File([b],'oficialandrericardo-stories.webp',{type:b.type||'image/webp'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'oficialandrericardo',text:text+'\n'+url,url});return}}catch(err){if(err&&err.name==='AbortError')return}
+   if(navigator.share){try{await navigator.share({title:shareData.title,text,url});return}catch(err){if(err&&err.name==='AbortError')return}}
+   shareToast(await copyShareLink()?'Link copiado — cole nos Stories 📸':'Abra no celular para compartilhar 📸');return;
+ }
+ const links={
+  whatsapp:'https://wa.me/?text='+e(text+'\n'+url),
+  x:'https://twitter.com/intent/tweet?text='+e(text)+'&url='+e(url),
+  facebook:'https://www.facebook.com/sharer/sharer.php?u='+e(url),
+  telegram:'https://t.me/share/url?url='+e(url)+'&text='+e(text)};
+ closeShare();window.open(links[where],'_blank','noopener');
+}
+
 document.getElementById('cmds').innerHTML=cmds.map((c,i)=>`<div class="cmd"><button class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.nextElementSibling.textContent);this.textContent='Copiado ✅'">Copiar</button><b>${i+1}. ${c[0]}</b><p style="margin:8px 0 0">“${c[1]}”</p></div>`).join('');
-document.getElementById('art-actions').innerHTML=actionBar('7 comandos da IA do WhatsApp que economizam seu tempo',false).replace('Em produção','Compartilhar no Instagram').replace('disabled','onclick="window.open(\'https://www.instagram.com/oficialandrericardo\',\'_blank\')"');
+document.getElementById('art-actions').innerHTML=actionBar('7 comandos da IA do WhatsApp que economizam seu tempo',false,'comandos-ia-whatsapp').replace('Em produção','Compartilhar no Instagram').replace('disabled','onclick="window.open(\'https://www.instagram.com/oficialandrericardo\',\'_blank\')"');
 renderComms();renderFeed();
 </script></body></html>
