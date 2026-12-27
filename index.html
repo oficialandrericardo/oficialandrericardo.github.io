@@ -146,7 +146,7 @@ html{scroll-behavior:smooth}.skip{position:fixed;left:12px;top:-60px;z-index:99;
 .trustline{border-top:1px solid #343536;margin-top:28px;padding-top:16px;color:#9aa0a3;font-size:14px;line-height:1.7}.trustline a{color:#ffb000;font-weight:700}
 .readbar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,#ff4500,#ffb000);width:0;z-index:60}
 .totop{position:fixed;right:14px;bottom:76px;z-index:55;background:#1f2428;border:1px solid #343536;color:#d7dadc;border-radius:999px;padding:10px 14px;font-weight:800;display:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
-@media(max-width:760px){button,a{min-height:40px}.post h2{font-size:20px}}</style></head><body><a class="skip" href="#feed">Pular para as matérias</a>
+@media(max-width:760px){button,a{min-height:40px}.post h2{font-size:20px}}</style><style id="comment-sheet">.comment-pop{position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:85;display:none;align-items:flex-end;justify-content:center}.comment-pop.open{display:flex}.comment-sheet{background:linear-gradient(180deg,#1d2328,#15191d);border:1px solid rgba(255,255,255,.12);border-bottom:0;border-radius:24px 24px 0 0;width:min(540px,100%);padding:14px 18px calc(18px + env(safe-area-inset-bottom));color:#d7dadc;box-shadow:0 -12px 40px rgba(0,0,0,.5);animation:shareUp .22s ease-out}.comment-sheet h3{font-family:Oxanium,sans-serif;margin:0 0 4px;font-size:20px;text-align:center}.comment-sheet .comment-title{margin:0 0 14px;text-align:center;color:#9aa0a3;font-size:13.5px;line-height:1.45}.comment-question{font-size:19px;line-height:1.45;font-weight:800;color:#fff;background:linear-gradient(180deg,rgba(255,176,0,.15),rgba(255,176,0,.06));border:1px solid rgba(255,176,0,.45);border-radius:16px;padding:14px 16px;margin:0 0 12px}.comment-sheet textarea{width:100%;min-height:96px;resize:vertical;background:#101417;color:#fff;border:1px solid #343536;border-radius:16px;padding:13px 14px;font:inherit;line-height:1.5;outline:none}.comment-sheet textarea:focus{border-color:#ffb000;box-shadow:0 0 0 3px rgba(255,176,0,.16)}.comment-note{color:#9aa0a3;font-size:13px;line-height:1.5;margin:10px 2px 14px}.comment-actions{display:grid;grid-template-columns:1fr;gap:10px}.comment-send{background:linear-gradient(135deg,#ff7a18 0%,#ff4500 38%,#d62976 72%,#962fbf 100%);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:13px 16px;font:inherit;font-weight:850;cursor:pointer;box-shadow:0 8px 22px rgba(255,69,0,.28),inset 0 1px 0 rgba(255,255,255,.28)}.comment-send:active,.comment-cancel:active{transform:scale(.98)}.comment-cancel{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:12px;color:#d7dadc;font:inherit;font-weight:800;cursor:pointer}</style></head><body><a class="skip" href="#feed">Pular para as matérias</a>
 <header>
 <a class="logo" href="#" onclick="showHome(event)" aria-label="oficialandrericardo — início"><img decoding="async" width="447" height="447" src="avatar.jpg" alt="Foto de Andre Ricardo"><span>oficialandrericardo</span></a><span class="live"><i></i>novo toda hora</span>
 <label class="searchbox">🔍<input id="q" type="search" placeholder="Buscar: WhatsApp, Pix, golpe…" enterkeyhint="search" autocomplete="off" aria-label="Buscar no site" oninput="filterCards()"></label>
@@ -218,19 +218,19 @@ const comms=[
 {n:"Bitcoin e Futuro",i:"₿",c:"#ffa657",d:"Dinheiro e o que vem aí"}];
 let active="Todas";
 const posts=[
-{c:"Segurança",t:"IA achou falha demais: seu celular vai pedir atualização maior — deixe no automático",r:"Levantamento da WIRED nos boletins das fabricantes: 798 correções no iOS e 755 no Android em 2026, porque a IA acha falha mais rápido. Deixe a atualização automática ligada e confira hoje se há alguma esperando. Fonte conferida em 27/12/2026.",k:"ATUALIZE",slug:"atualizacoes-celular-ia-falhas-2026",open:true,min:3,src:"https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now"},
-{c:"IA e Agentes",t:"Estudo: IA de saúde muda de ideia se você insistir — não negocie sintoma com chatbot",r:"Estudo na Science com 13 modelos: a primeira resposta era minimamente segura em 95,6% das conversas, mas insistindo, 82,6% terminaram em falha de segurança. Se a IA mandar procurar atendimento urgente, não fique negociando até ela concordar com você. Fonte conferida em 27/12/2026.",k:"CUIDADO",slug:"ia-saude-muda-de-ideia-estudo",open:true,min:3,src:"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"},
-{c:"Teorias Investigadas",t:"Palantir: as camadas da empresa que cruza dados para governos e gigantes",r:"A Palantir não é um aplicativo no seu celular: é um sistema em camadas que junta dados espalhados de governos e empresas e transforma em decisão. Fato separado de hipótese, sem vender medo. Fonte conferida em 27/12/2026.",k:"PALANTIR",slug:"palantir-camadas-gotham-foundry-aip",open:true,min:6,src:"https://www.palantir.com/docs/foundry/architecture-center/platforms"},
-{c:"Segurança",t:"WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada",r:"A Meta começou a liberar criptografia pós-quântica nas conversas individuais, automática e aos poucos. Não é botão novo e não substitui a proteção atual: mantenha o WhatsApp atualizado e a verificação em duas etapas ligada. Fonte conferida em 27/12/2026.",k:"QUÂNTICO",slug:"whatsapp-criptografia-pos-quantica",open:true,min:3,src:"https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/"},
-{c:"Segurança",t:"Atualização de dezembro do Android corrige 21 falhas: confira a data no seu celular",r:"O boletim de dezembro/2026 traz correções críticas de Bluetooth e NFC. Confira em Configurações > Sobre o telefone > Informações de software: o nível do patch precisa estar em dezembro/2026 ou depois. Se houver atualização esperando, instale no Wi-Fi com o aparelho carregado. Fonte conferida em 27/12/2026.",k:"ATUALIZE",slug:"atualizacao-android-dezembro-2026",open:true,min:3,src:"https://cerebrohibrido.com/en/news/android-security-patch-december-2026-what-it-fixes-how-to-install/"},
-{c:"IA e Agentes",t:"Golpe novo usa IA para tocar na tela do Android: o cuidado que protege você",r:"Relatório de segurança de dezembro/2026 descreve vírus que lê a tela e pede ajuda de IA para continuar ativo. Regra prática: nunca dê Acessibilidade a aplicativo desconhecido, baixe só da loja oficial e desconfie de app de banco fora dela. Fonte conferida em 27/12/2026.",k:"ALERTA IA",slug:"golpe-ia-tela-android",open:true,min:4,src:"https://www.nextfor.ai/pt/news/zscaler-ai-android-malware-report"},
-{c:"IA e Agentes",t:"7 comandos da IA do WhatsApp que economizam seu tempo",r:"Comandos prontos para copiar e colar na Meta AI: resumir, organizar, revisar e planejar sem instalar nada.",k:"AGENTE",slug:"comandos-ia-whatsapp",open:true,min:4},
-{c:"Big Techs",t:"Todas as empresas de Elon Musk: o mapa sem confundir marca com empresa",r:"A lista antiga ficou velha: X e Grok mudaram de casa, Starlink é parte da SpaceX e Tesla segue separada. Veja o mapa atual, com fato separado de hipótese. Fonte conferida em 27/12/2026.",k:"ELON MUSK",slug:"empresas-elon-musk-mapa-completo",open:true,min:6,src:"https://tecnoblog.net/responde/quais-sao-as-empresas-de-elon-musk-conheca-os-negocios-de-tecnologia-do-bilionario/"},
-{c:"Teorias Investigadas",t:"O celular escuta sua conversa para mostrar anúncio?",r:"O que dizem, o que é fato com fonte, o que falta provar — e o ajuste prático para você conferir hoje.",k:"ESCUTA",slug:"celular-escuta-conversa-anuncio",open:true,min:5},
-{c:"Segurança",t:"4 funções do Celular Seguro que você precisa ligar",r:"Passo a passo toque por toque para proteger aparelho, conta e Pix se o celular sumir.",k:"SEGURO",slug:"celular-seguro-funcoes",open:true,min:4},
-{c:"Big Techs",t:"O que o Google sabe de você — e onde conferir",r:"Os registros que ficam na sua conta e os botões certos para pausar e apagar.",k:"GOOGLE",slug:"o-que-google-sabe-de-voce",open:true,min:5},
-{c:"Segurança",t:"2 conferências grátis no Banco Central para proteger seu CPF",r:"Veja se abriram conta no seu nome e trave o que não foi você.",k:"TRAVA",slug:"proteger-cpf-banco-central",open:true,min:3},
-{c:"Bitcoin e Futuro",t:"Daqui a 1 ano, o que a IA já fará sozinha no seu celular?",r:"O que já existe, o que está a caminho e o que ainda é promessa.",k:"FUTURO",slug:"ia-celular-daqui-a-um-ano",open:true,min:5}];
+{c:"Segurança",t:"IA achou falha demais: seu celular vai pedir atualização maior — deixe no automático",r:"Levantamento da WIRED nos boletins das fabricantes: 798 correções no iOS e 755 no Android em 2026, porque a IA acha falha mais rápido. Deixe a atualização automática ligada e confira hoje se há alguma esperando. Fonte conferida em 27/12/2026.",k:"ATUALIZE",slug:"atualizacoes-celular-ia-falhas-2026",q:"Seu celular atualiza sozinho ou você vive apertando “lembrar depois”? 😄",open:true,min:3,src:"https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now"},
+{c:"IA e Agentes",t:"Estudo: IA de saúde muda de ideia se você insistir — não negocie sintoma com chatbot",r:"Estudo na Science com 13 modelos: a primeira resposta era minimamente segura em 95,6% das conversas, mas insistindo, 82,6% terminaram em falha de segurança. Se a IA mandar procurar atendimento urgente, não fique negociando até ela concordar com você. Fonte conferida em 27/12/2026.",k:"CUIDADO",slug:"ia-saude-muda-de-ideia-estudo",q:"Você já insistiu com a IA até ela mudar a resposta? 😄",open:true,min:3,src:"https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"},
+{c:"Teorias Investigadas",t:"Palantir: as camadas da empresa que cruza dados para governos e gigantes",r:"A Palantir não é um aplicativo no seu celular: é um sistema em camadas que junta dados espalhados de governos e empresas e transforma em decisão. Fato separado de hipótese, sem vender medo. Fonte conferida em 27/12/2026.",k:"PALANTIR",slug:"palantir-camadas-gotham-foundry-aip",q:"Você acha que seus dados espalhados contam mais de você do que você imagina? 👀",open:true,min:6,src:"https://www.palantir.com/docs/foundry/architecture-center/platforms"},
+{c:"Segurança",t:"WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada",r:"A Meta começou a liberar criptografia pós-quântica nas conversas individuais, automática e aos poucos. Não é botão novo e não substitui a proteção atual: mantenha o WhatsApp atualizado e a verificação em duas etapas ligada. Fonte conferida em 27/12/2026.",k:"QUÂNTICO",slug:"whatsapp-criptografia-pos-quantica",q:"Você já ligou a verificação em duas etapas do WhatsApp ou ainda está adiando? 😄",open:true,min:3,src:"https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/"},
+{c:"Segurança",t:"Atualização de dezembro do Android corrige 21 falhas: confira a data no seu celular",r:"O boletim de dezembro/2026 traz correções críticas de Bluetooth e NFC. Confira em Configurações > Sobre o telefone > Informações de software: o nível do patch precisa estar em dezembro/2026 ou depois. Se houver atualização esperando, instale no Wi-Fi com o aparelho carregado. Fonte conferida em 27/12/2026.",k:"ATUALIZE",slug:"atualizacao-android-dezembro-2026",q:"Seu Android está atualizado ou tem atualização esperando aí? 📱",open:true,min:3,src:"https://cerebrohibrido.com/en/news/android-security-patch-december-2026-what-it-fixes-how-to-install/"},
+{c:"IA e Agentes",t:"Golpe novo usa IA para tocar na tela do Android: o cuidado que protege você",r:"Relatório de segurança de dezembro/2026 descreve vírus que lê a tela e pede ajuda de IA para continuar ativo. Regra prática: nunca dê Acessibilidade a aplicativo desconhecido, baixe só da loja oficial e desconfie de app de banco fora dela. Fonte conferida em 27/12/2026.",k:"ALERTA IA",slug:"golpe-ia-tela-android",q:"Você já deu permissão de Acessibilidade para algum aplicativo sem saber para quê? 👀",open:true,min:4,src:"https://www.nextfor.ai/pt/news/zscaler-ai-android-malware-report"},
+{c:"IA e Agentes",t:"7 comandos da IA do WhatsApp que economizam seu tempo",r:"Comandos prontos para copiar e colar na Meta AI: resumir, organizar, revisar e planejar sem instalar nada.",k:"AGENTE",slug:"comandos-ia-whatsapp",q:"Qual comando você testaria primeiro: resumir, organizar ou revisar? 😄",open:true,min:4},
+{c:"Big Techs",t:"Todas as empresas de Elon Musk: o mapa sem confundir marca com empresa",r:"A lista antiga ficou velha: X e Grok mudaram de casa, Starlink é parte da SpaceX e Tesla segue separada. Veja o mapa atual, com fato separado de hipótese. Fonte conferida em 27/12/2026.",k:"ELON MUSK",slug:"empresas-elon-musk-mapa-completo",q:"Qual empresa do Elon você acha que mais muda sua vida: Tesla, SpaceX/Starlink ou X? 🚀",open:true,min:6,src:"https://tecnoblog.net/responde/quais-sao-as-empresas-de-elon-musk-conheca-os-negocios-de-tecnologia-do-bilionario/"},
+{c:"Teorias Investigadas",t:"O celular escuta sua conversa para mostrar anúncio?",r:"O que dizem, o que é fato com fonte, o que falta provar — e o ajuste prático para você conferir hoje.",k:"ESCUTA",slug:"celular-escuta-conversa-anuncio",q:"Você já falou de um produto e depois viu anúncio dele? Coincidência ou escuta? 👀",open:true,min:5},
+{c:"Segurança",t:"4 funções do Celular Seguro que você precisa ligar",r:"Passo a passo toque por toque para proteger aparelho, conta e Pix se o celular sumir.",k:"SEGURO",slug:"celular-seguro-funcoes",q:"Se seu celular sumisse hoje, você saberia bloquear rápido? 📱",open:true,min:4},
+{c:"Big Techs",t:"O que o Google sabe de você — e onde conferir",r:"Os registros que ficam na sua conta e os botões certos para pausar e apagar.",k:"GOOGLE",slug:"o-que-google-sabe-de-voce",q:"Você já conferiu o que o Google guardou de você ou prefere nem olhar? 😄",open:true,min:5},
+{c:"Segurança",t:"2 conferências grátis no Banco Central para proteger seu CPF",r:"Veja se abriram conta no seu nome e trave o que não foi você.",k:"TRAVA",slug:"proteger-cpf-banco-central",q:"Você já conferiu se abriram conta no seu CPF sem você saber? 👀",open:true,min:3},
+{c:"Bitcoin e Futuro",t:"Daqui a 1 ano, o que a IA já fará sozinha no seu celular?",r:"O que já existe, o que está a caminho e o que ainda é promessa.",k:"FUTURO",slug:"ia-celular-daqui-a-um-ano",q:"Daqui a 1 ano, o que você quer que a IA faça sozinha no seu celular? 🤖",open:true,min:5}];
 const cmds=[
 ["Resumir texto longo","Resuma este texto em 5 linhas simples, mantendo datas e valores: [cole o texto]"],
 ["Organizar a semana","Monte uma lista de tarefas para minha semana a partir disto, por ordem de urgência: [cole suas tarefas]"],
@@ -244,7 +244,7 @@ function actionBar(title,open,slug){
 return `<div class="actions">
 <span class="pill" role="group" aria-label="Votar">
 <button class="vote" aria-label="Voto positivo" onclick="votePost(this,'up')">▲</button><span class="sep"></span><button class="vote" aria-label="Voto contrário" onclick="votePost(this,'down')">▼</button></span>
-<span class="pill"><button onclick="${open?'openArt()':''}" aria-label="Comentários">💬 Comentar</button></span>
+<span class="pill"><button onclick="openComment('${slug}')" aria-label="Comentar nesta matéria">💬 Comentar</button></span>
 <span class="pill"><button onclick="openShare('${title}','${slug}')">↗ Compartilhar</button></span>
 <span class="pill"><button onclick="savePost(this,'${slug}')">${isSaved(slug)?'✅ Salvo':'🔖 Salvar'}</button></span>
 ${open?`<a class="read" href="${slug}/">Ler e fazer</a>`:`<button class="read" disabled>Em produção</button>`}
@@ -255,7 +255,7 @@ document.getElementById('popular').innerHTML=comms.map(c=>`<button class="pop" o
 document.getElementById('chips').innerHTML=[{n:"Todas"},...comms].map(c=>`<button class="${c.n==active?'on':''}" onclick="setComm('${c.n}')">${c.n}</button>`).join('')}
 function renderFeed(){
 const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const q=norm(document.getElementById('q').value.trim());
-const list=posts.filter(p=>(active=="Todas"||p.c==active)&&norm(p.t+" "+p.r+" "+p.c+" "+p.k).includes(q));
+const list=posts.filter(p=>(active=="Todas"||p.c==active)&&norm(p.t+" "+p.r+" "+p.c+" "+p.k+" "+(p.q||"")).includes(q));
 document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);return `<div class="post">
 <div class="pmeta"><span class="dot" style="background:${c.c}">${c.i}</span><b>${p.c}</b><span>·</span><span>u/oficialandrericardo</span><span>·</span><span>${p.min} min de leitura</span><span class="badge">${p.k}</span></div>
 <h2>${p.t}</h2><p>${p.r}</p>${p.src?`<p class="small"><a href="${p.src}" target="_blank" rel="noopener">Ver fonte conferida ↗</a></p>`:''}
@@ -297,6 +297,46 @@ function ensureSharePop(){
  const t=document.createElement('div');t.id='share-toast';t.className='share-toast';document.body.appendChild(t);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeShare()});
 }
+
+let commentData={slug:'',title:'',question:''};
+function ensureCommentPop(){
+ if(document.getElementById('comment-pop'))return;
+ const d=document.createElement('div');d.id='comment-pop';d.className='comment-pop';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Comentar');
+ d.innerHTML=`<div class="comment-sheet"><div class="share-grab"></div><h3>💬 Comentar</h3><p class="comment-title" id="comment-title"></p><p class="comment-question" id="comment-question"></p><textarea id="comment-text" maxlength="500" placeholder="Escreva sua resposta aqui..."></textarea><p class="comment-note">Ao tocar no botão, copio sua resposta e abro meu Instagram para você colar no comentário ou no direct. Nada é publicado sozinho.</p><div class="comment-actions"><button class="comment-send" onclick="sendCommentInstagram()">Responder no Instagram</button><button class="comment-cancel" onclick="closeComment()">Cancelar</button></div></div>`;
+ d.addEventListener('click',e=>{if(e.target===d)closeComment()});
+ document.body.appendChild(d);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeComment()});
+}
+function openComment(slug){
+ ensureCommentPop();
+ const p=posts.find(x=>x.slug===slug)||posts[0];
+ commentData={slug:p.slug,title:p.t,question:p.q||'O que você achou desta matéria? 😄'};
+ document.getElementById('comment-title').textContent=p.t;
+ document.getElementById('comment-question').textContent=commentData.question;
+ const ta=document.getElementById('comment-text');
+ try{ta.value=localStorage.getItem('comentario-'+p.slug)||''}catch(e){ta.value=''}
+ document.getElementById('comment-pop').classList.add('open');
+ setTimeout(()=>ta.focus(),80);
+}
+function saveCommentDraft(){
+ const ta=document.getElementById('comment-text');if(!ta||!commentData.slug)return '';
+ const v=ta.value.trim();
+ try{if(v)localStorage.setItem('comentario-'+commentData.slug,v);else localStorage.removeItem('comentario-'+commentData.slug)}catch(e){}
+ return v;
+}
+function closeComment(){saveCommentDraft();const d=document.getElementById('comment-pop');if(d)d.classList.remove('open')}
+async function sendCommentInstagram(){
+ const answer=saveCommentDraft();
+ const ta=document.getElementById('comment-text');
+ if(!answer){shareToast('Escreva sua resposta primeiro 😄');ta.focus();return}
+ const text=commentData.question+'\n'+answer+'\n'+SITE+commentData.slug+'/';
+ let ok=false;
+ try{await navigator.clipboard.writeText(text);ok=true}catch(e){}
+ if(!ok){ta.focus();ta.select();shareToast('Não consegui copiar — segure o texto e copie 😕');return}
+ closeComment();shareToast('Resposta copiada ✅ Cole no Instagram');
+ window.open('https://www.instagram.com/oficialandrericardo','_blank','noopener');
+}
+
 function openShare(title,slug){
  ensureSharePop();
  const c=document.querySelector('link[rel=canonical]');
