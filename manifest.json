@@ -1,0 +1,16 @@
+{
+  "name": "oficialandrericardo",
+  "short_name": "oficialandrericardo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1113",
+  "theme_color": "#0e1113",
+  "icons": [
+    {
+      "src": "avatar.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
