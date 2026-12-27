@@ -88,7 +88,7 @@ article p,article li{line-height:1.7;font-size:17px}
 .chips button.on{background:var(--orange);color:#fff}
 @media(max-width:1080px){.wrap{grid-template-columns:220px minmax(0,1fr)}.right{display:none}}
 @media(max-width:760px){body{padding-bottom:46px}.wrap{grid-template-columns:1fr;padding:0 8px}.left{display:none}.chips{display:flex}.feedcol{padding:10px 6px}header{height:50px;gap:8px;padding:0 6px 0 8px;top:6px;left:6px;right:6px}body{padding-top:64px}.chips{top:58px}.logo span,.live{display:none}.logo img{width:34px;height:34px}.searchbox{padding:0 9px;gap:5px}.searchbox input{padding:8px 0;font-size:14px}.follow{padding:7px 11px;font-size:0}.follow::after{content:"Seguir";font-size:13px}.sortbar{gap:6px}.sort{padding:6px 10px;font-size:13px}.clouds{padding:6px 9px;font-size:12px}footer{padding:5px 6px;gap:5px;flex-wrap:nowrap}footer a{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-@media(max-width:380px){.sort{padding:6px 8px}.clouds .gratis{display:none}}
+@media(max-width:380px){.sort{padding:6px 8px}}
 
 footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#fff;border-radius:999px;padding:6px 12px;font-weight:800;white-space:nowrap;flex:0 1 auto;min-width:0}
 @media(max-width:760px){footer button{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;overflow:hidden;text-overflow:ellipsis}}
@@ -156,7 +156,7 @@ p,li,h1,h2,h3,h4{overflow-wrap:break-word}a{overflow-wrap:anywhere}
 .share-sheet,.comment-sheet{max-width:100%}
 @media(max-width:760px){
 .sortbar{flex-wrap:wrap}
-.sortbar .sort,.sortbar .clouds{flex:1 1 calc(50% - 6px);min-width:0;margin-left:0;text-align:center;justify-content:center}
+.sortbar .sort,.sortbar .clouds{flex:1 1 calc(50% - 7px);min-width:0;margin-left:0;text-align:center;justify-content:center}
 header,.minihead{max-width:calc(100% - 12px)}
 footer{max-width:100%}
 .share-toast{max-width:calc(100% - 24px);white-space:normal;text-align:center}
@@ -169,7 +169,8 @@ button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chi
 .poll button{text-align:center;justify-content:center}
 
 /* respiro entre selo/icone e palavra: nenhuma palavra colada na outra */
-.pmeta,.comm,.pop,.navitem,header,.minihead,footer,.actions,.sortbar,.author{gap:10px}
+.pmeta,.comm,.pop,.navitem,header,.minihead,footer,.actions,.author{gap:10px}
+.sortbar{gap:14px}
 .pmeta .dot,.comm .dot,.pop .dot{margin-right:2px;flex:none}
 .badge{margin-left:2px}
 </style><style id="ux-final">/* UX final: toque confortavel, sem zoom forcado, areas seguras */html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:76px}body{line-height:1.55;padding-bottom:calc(84px + env(safe-area-inset-bottom))}button,a,input,textarea,select{touch-action:manipulation}input,textarea,select{font-size:16px}footer{padding-bottom:calc(8px + env(safe-area-inset-bottom))}@media(max-width:760px){button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,.chips button,.pill button,footer a,footer button,.poll button,.navitem,.comm,.pop{min-height:44px}.searchbox input{font-size:16px;padding:10px 0}body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}.post p,.panel p{font-size:15.5px;line-height:1.6}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}</style></head><body><a class="skip" href="#feed">Pular para as matérias</a>
@@ -185,7 +186,7 @@ button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chi
 <button class="navitem on" onclick="setComm('Todas')"><span class="ic">🏠</span>Início</button>
 <button class="navitem" onclick="setTab('alta')"><span class="ic">🔥</span>Em alta</button>
 <button class="navitem" onclick="setTab('novos')"><span class="ic">🆕</span>Novos</button>
-<a class="navitem" href="mini-curso/"><span class="ic">🎓</span>Mini curso grátis</a>
+<a class="navitem" href="mini-curso/"><span class="ic">🎓</span>Mini curso</a>
 <h4>Comunidades</h4><div id="comms"></div>
 <p class="small">Um artigo rico por dia: um dia útil no celular, outro teoria investigada ou bastidor de big tech.</p>
 </aside>
@@ -195,8 +196,8 @@ button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chi
 <div class="sortbar">
 <button class="sort on" id="sort-alta" onclick="setTab('alta')">🔥 Em alta ▾</button>
 <button class="sort" id="sort-novos" onclick="setTab('novos')">🆕 Novos</button>
-<a class="clouds" href="mini-curso/" style="margin-left:0">🎓 Mini curso grátis</a>
-<a class="clouds" href="https://muse.ai/s/32-nuvens-gratis-oficialandrericardo-xgxm6xrxunxabmxry/hUHtUagZLpxBbdADUBdkijyOzZrh1VlV1-MaZzEy-iE" target="_blank" rel="noopener">☁️ 32 nuvens<span class="gratis"> grátis</span></a>
+<a class="clouds" href="mini-curso/" style="margin-left:0">🎓 Mini curso</a>
+<a class="clouds" href="https://muse.ai/s/32-nuvens-gratis-oficialandrericardo-xgxm6xrxunxabmxry/hUHtUagZLpxBbdADUBdkijyOzZrh1VlV1-MaZzEy-iE" target="_blank" rel="noopener" aria-label="32 nuvens grátis" title="32 nuvens grátis">☁️ Nuvens</a>
 </div>
 <div id="feed"></div>
 <p class="small" id="none" hidden>Nada encontrado 😕 Tente: <button onclick="quickQ('WhatsApp')">WhatsApp</button> · <button onclick="quickQ('golpe')">golpe</button> · <button onclick="quickQ('IA')">IA</button> · <button onclick="quickQ('')">ver tudo</button></p>
