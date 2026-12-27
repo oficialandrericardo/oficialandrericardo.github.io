@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://oficialandrericardo.github.io/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/ia-saude-muda-de-ideia-estudo/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/whatsapp-criptografia-pos-quantica/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/atualizacao-android-dezembro-2026/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/golpe-ia-tela-android/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/comandos-ia-whatsapp/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/celular-escuta-conversa-anuncio/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/celular-seguro-funcoes/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/o-que-google-sabe-de-voce/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/proteger-cpf-banco-central/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/ia-celular-daqui-a-um-ano/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://oficialandrericardo.github.io/atualizacoes-celular-ia-falhas-2026/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://oficialandrericardo.github.io/atualizacao-android-dezembro-2026/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/atualizacao-android-dezembro-2026/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/atualizacoes-celular-ia-falhas-2026/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/atualizacoes-celular-ia-falhas-2026/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/celular-escuta-conversa-anuncio/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/celular-escuta-conversa-anuncio/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/celular-seguro-funcoes/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/celular-seguro-funcoes/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/comandos-ia-whatsapp/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/comandos-ia-whatsapp/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/golpe-ia-tela-android/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/golpe-ia-tela-android/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/ia-celular-daqui-a-um-ano/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/ia-celular-daqui-a-um-ano/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/ia-saude-muda-de-ideia-estudo/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/ia-saude-muda-de-ideia-estudo/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/o-que-google-sabe-de-voce/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/o-que-google-sabe-de-voce/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/proteger-cpf-banco-central/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/proteger-cpf-banco-central/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/whatsapp-criptografia-pos-quantica/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/whatsapp-criptografia-pos-quantica/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/sobre/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://oficialandrericardo.github.io/privacidade/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://oficialandrericardo.github.io/palantir-camadas-gotham-foundry-aip/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/palantir-camadas-gotham-foundry-aip/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/empresas-elon-musk-mapa-completo/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/empresas-elon-musk-mapa-completo/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/gemini-le-tela-privada-android/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/gemini-le-tela-privada-android/og.jpg</image:loc></image:image></url>
+<url><loc>https://oficialandrericardo.github.io/falha-airdrop-iphone-atualize/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://oficialandrericardo.github.io/falha-airdrop-iphone-atualize/og.jpg</image:loc></image:image></url>
 </urlset>
