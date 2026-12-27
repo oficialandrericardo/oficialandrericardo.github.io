@@ -91,10 +91,6 @@ article p,article li{line-height:1.7;font-size:17px}
 @media(max-width:760px){body{padding-bottom:46px}.wrap{grid-template-columns:1fr;padding:0 8px}.left{display:none}.chips{display:flex}.feedcol{padding:10px 6px}header{height:52px;gap:7px;padding:0 8px}body{padding-top:52px}.chips{top:52px}.logo{gap:6px;font-size:12.5px}.logo img{width:32px;height:32px}.logo span{max-width:104px;overflow:hidden;text-overflow:ellipsis}.searchbox{padding:0 9px;gap:5px}.searchbox input{padding:8px 0;font-size:14px}.follow{padding:7px 11px;font-size:0}.follow::after{content:"Seguir";font-size:13px}.sortbar{gap:6px}.sort{padding:6px 10px;font-size:13px}.clouds{padding:6px 9px;font-size:12px}footer{padding:5px 6px;gap:5px;flex-wrap:nowrap}footer a{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 @media(max-width:380px){.logo span{max-width:76px}.sort{padding:6px 8px}.clouds .gratis{display:none}}
 
-.sharecta{border:1px solid #d62976;background:linear-gradient(135deg,#1d1420,#181c1f 55%);border-radius:16px;padding:14px;margin:10px 0 4px}
-.sharecta h3{font-family:Oxanium,sans-serif;margin:0 0 6px;font-size:18px}.sharecta p{margin:0 0 12px;color:#c8ccce;line-height:1.5}
-.sharebtns{display:flex;gap:8px;flex-wrap:wrap}.storiesbtn{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);color:#fff;border-radius:999px;padding:10px 16px;font-weight:800}
-.copybtn{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-weight:700}
 footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#fff;border-radius:999px;padding:6px 12px;font-weight:800;white-space:nowrap;flex:0 1 auto;min-width:0}
 @media(max-width:760px){footer button{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;overflow:hidden;text-overflow:ellipsis}}
 </style></head><body>
@@ -120,7 +116,6 @@ footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#f
 <button class="sort" id="sort-novos" onclick="setTab('novos')">🆕 Novos</button>
 <a class="clouds" href="https://muse.ai/s/32-nuvens-gratis-oficialandrericardo-xgxm6xrxunxabmxry/hUHtUagZLpxBbdADUBdkijyOzZrh1VlV1-MaZzEy-iE" target="_blank" rel="noopener">☁️ 32 nuvens<span class="gratis"> grátis</span></a>
 </div>
-<section class="sharecta"><h3>📸 Divulgue nos seus Stories</h3><p>Um toque manda a arte pronta + texto com @oficialandrericardo. Escolha <b>Instagram → Seu story</b> e adicione o adesivo de link. Manda pra 1 amigo que precisa — sem spam 👊</p><div class="sharebtns"><button class="storiesbtn" onclick="shareStories()">📸 Add aos Stories</button><button class="copybtn" onclick="copyShareText()">📋 Copiar texto pronto</button><a class="copybtn" href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">Seguir no Instagram</a></div></section>
 <div id="feed"></div>
 <p class="small" id="none" hidden>Nada encontrado. Tente outra palavra.</p>
 </section>
@@ -154,7 +149,7 @@ footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#f
 <a href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">📷 Instagram</a>
 <a href="https://youtube.com/@oficialandrericardoyt" target="_blank" rel="noopener">▶️ YouTube</a>
 <a href="https://br.linkedin.com/in/oficialandrericardo" target="_blank" rel="noopener">💼 LinkedIn</a>
-<button onclick="shareStories()" aria-label="Divulgar nos Stories">📸 Stories</button>
+<button onclick="shareStories()" aria-label="Stories">Stories</button>
 </footer>
 <script>
 const comms=[
@@ -190,7 +185,7 @@ return `<div class="actions">
 <span class="pill" role="group" aria-label="Votar">
 <button class="vote" aria-label="Voto positivo" onclick="votePost(this,'up')">▲</button><span class="sep"></span><button class="vote" aria-label="Voto contrário" onclick="votePost(this,'down')">▼</button></span>
 <span class="pill"><button onclick="${open?'openArt()':''}" aria-label="Comentários">💬 Comentar</button></span>
-<span class="pill"><button onclick="shareStories('${title}','${slug}')">📸 Stories</button></span>
+<span class="pill"><button onclick="shareStories('${title}','${slug}')">Stories</button></span>
 <span class="pill"><button onclick="shareArt('${title}')">↗ Compartilhar</button></span>
 <span class="pill"><button onclick="savePost(this)">🔖 Salvar</button></span>
 ${open?`<a class="read" href="${slug}/">Ler e fazer</a>`:`<button class="read" disabled>Em produção</button>`}
@@ -221,7 +216,6 @@ function showHome(e){e.preventDefault();document.getElementById('home').style.di
 const SITE='https://oficialandrericardo.github.io/';
 function shareUrl(slug){return (slug?SITE+slug+'/':SITE)+'?utm_source=stories&utm_medium=share&utm_campaign=divulgar'}
 function shareText(t){return '🤯 '+(t||'Conteúdo novo toda hora: dicas de celular, IA e segurança passo a passo')+'\nSegue @oficialandrericardo 👊'}
-async function copyShareText(t,slug){const txt=shareText(t)+'\n'+shareUrl(slug);try{await navigator.clipboard.writeText(txt);alert('Texto pronto copiado ✅ Cole nos Stories e adicione o adesivo de link 👊')}catch(e){prompt('Copie o texto pronto:',txt)}}
 async function shareStories(t,slug){
  const url=shareUrl(slug), text=shareText(t);
  // 1) Melhor caminho no celular: manda a arte pronta + texto (a pessoa escolhe Instagram > Seu story)
@@ -232,8 +226,7 @@ async function shareStories(t,slug){
  }catch(e){if(e&&e.name==='AbortError')return}
  // 2) Compartilhamento nativo só texto+link
  if(navigator.share){try{await navigator.share({title:t||'oficialandrericardo',text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
- // 3) Sem compartilhamento nativo: copia texto pronto
- await copyShareText(t,slug);
+ alert('Abra no celular e toque em Stories para compartilhar 👊');
 }
 async function shareArt(t){return shareStories(t)}
 document.getElementById('cmds').innerHTML=cmds.map((c,i)=>`<div class="cmd"><button class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.nextElementSibling.textContent);this.textContent='Copiado ✅'">Copiar</button><b>${i+1}. ${c[0]}</b><p style="margin:8px 0 0">“${c[1]}”</p></div>`).join('');
