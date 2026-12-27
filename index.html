@@ -167,6 +167,11 @@ footer{max-width:100%}
 button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chips button,.pill button,.share-opt,.share-cancel,.comment-send,.comment-cancel,.totop{text-align:center;justify-content:center;align-items:center}
 .btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chips button,.pill button,.comment-send,.comment-cancel{display:inline-flex}
 .poll button{text-align:center;justify-content:center}
+
+/* respiro entre selo/icone e palavra: nenhuma palavra colada na outra */
+.pmeta,.comm,.pop,.navitem,header,.minihead,footer,.actions,.sortbar,.author{gap:10px}
+.pmeta .dot,.comm .dot,.pop .dot{margin-right:2px;flex:none}
+.badge{margin-left:2px}
 </style></head><body><a class="skip" href="#feed">Pular para as matérias</a>
 <header>
 <a class="logo" href="#" onclick="showHome(event)" aria-label="oficialandrericardo — início"><img decoding="async" width="447" height="447" src="avatar.jpg" alt="Foto de Andre Ricardo"><span>oficialandrericardo</span></a><span class="live"><i></i>novo toda hora</span>
@@ -215,7 +220,7 @@ button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chi
 
 <article id="artigo">
 <button class="ghost" onclick="showHome(event)">← Voltar ao feed</button>
-<p class="pmeta" style="margin-top:16px"><span class="dot" style="background:#ffb000">IA</span><b>IA e Agentes</b><span>·</span><span>Útil no celular</span><span class="badge">AGENTE</span><span>· 4 min de leitura</span></p>
+<p class="pmeta" style="margin-top:16px"><span class="dot" style="background:#ffb000">🤖</span><b>IA e Agentes</b><span>·</span><span>Útil no celular</span><span class="badge">AGENTE</span><span>· 4 min de leitura</span></p>
 <h1>7 comandos da IA do WhatsApp que economizam seu tempo</h1>
 <div class="author"><img decoding="async" width="447" height="447" class="avatar" src="avatar.jpg" alt="Andre Ricardo"><div><b style="color:var(--txt)">Andre Ricardo</b><br>@oficialandrericardo · publicado em 27/12/2026</div></div>
 <p><b>Resposta direta:</b> abra a Meta AI no seu WhatsApp, cole um dos comandos abaixo trocando o trecho entre colchetes, e ela faz o trabalho pesado para você. Não precisa instalar outro aplicativo nem pagar nada para testar.</p>
@@ -235,8 +240,8 @@ button,.btn,.read,.sort,.clouds,.ghost,.copy,.follow,footer a,footer button,.chi
 <script>
 const comms=[
 {n:"Útil no Celular",i:"📱",c:"#7ee787",d:"Truque que resolve no aparelho"},
-{n:"IA e Agentes",i:"IA",c:"#ffb000",d:"IA grátis trabalhando por você"},
-{n:"Big Techs",i:"BT",c:"#79c0ff",d:"Bastidor das gigantes"},
+{n:"IA e Agentes",i:"🤖",c:"#ffb000",d:"IA grátis trabalhando por você"},
+{n:"Big Techs",i:"🏢",c:"#79c0ff",d:"Bastidor das gigantes"},
 {n:"Teorias Investigadas",i:"🔎",c:"#d2a8ff",d:"Fato separado de boato"},
 {n:"Segurança",i:"🛡️",c:"#ff7b72",d:"Proteja conta, Pix e CPF"},
 {n:"Bitcoin e Futuro",i:"₿",c:"#ffa657",d:"Dinheiro e o que vem aí"}];
