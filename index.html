@@ -150,6 +150,9 @@ const comms=[
 {n:"Bitcoin e Futuro",i:"₿",c:"#ffa657",d:"Dinheiro e o que vem aí"}];
 let active="Todas";
 const posts=[
+{c:"Segurança",t:"WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada",r:"A Meta começou a liberar criptografia pós-quântica nas conversas individuais, automática e aos poucos. Não é botão novo e não substitui a proteção atual: mantenha o WhatsApp atualizado e a verificação em duas etapas ligada. Fonte conferida em 27/12/2026.",k:"QUÂNTICO",min:3,src:"https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/"},
+{c:"Segurança",t:"Atualização de dezembro do Android corrige 21 falhas: confira a data no seu celular",r:"O boletim de dezembro/2026 traz correções críticas de Bluetooth e NFC. Confira em Configurações > Sobre o telefone > Informações de software: o nível do patch precisa estar em dezembro/2026 ou depois. Se houver atualização esperando, instale no Wi-Fi com o aparelho carregado. Fonte conferida em 27/12/2026.",k:"ATUALIZE",min:3,src:"https://cerebrohibrido.com/en/news/android-security-patch-december-2026-what-it-fixes-how-to-install/"},
+{c:"IA e Agentes",t:"Golpe novo usa IA para tocar na tela do Android: o cuidado que protege você",r:"Relatório de segurança de dezembro/2026 descreve vírus que lê a tela e pede ajuda de IA para continuar ativo. Regra prática: nunca dê Acessibilidade a aplicativo desconhecido, baixe só da loja oficial e desconfie de app de banco fora dela. Fonte conferida em 27/12/2026.",k:"ALERTA IA",min:4,src:"https://www.nextfor.ai/pt/news/zscaler-ai-android-malware-report"},
 {c:"IA e Agentes",t:"7 comandos da IA do WhatsApp que economizam seu tempo",r:"Comandos prontos para copiar e colar na Meta AI: resumir, organizar, revisar e planejar sem instalar nada.",k:"AGENTE",min:4,open:true},
 {c:"Teorias Investigadas",t:"O celular escuta sua conversa para mostrar anúncio?",r:"O que dizem, o que é fato com fonte, o que falta provar — e o ajuste prático para você conferir hoje.",k:"ESCUTA",min:5},
 {c:"Segurança",t:"4 funções do Celular Seguro que você precisa ligar",r:"Passo a passo toque por toque para proteger aparelho, conta e Pix se o celular sumir.",k:"SEGURO",min:4},
@@ -183,7 +186,7 @@ const q=document.getElementById('q').value.toLowerCase();
 const list=posts.filter(p=>(active=="Todas"||p.c==active)&&(p.t+" "+p.r+" "+p.c).toLowerCase().includes(q));
 document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);return `<div class="post">
 <div class="pmeta"><span class="dot" style="background:${c.c}">${c.i}</span><b>${p.c}</b><span>·</span><span>u/oficialandrericardo</span><span>·</span><span>${p.min} min de leitura</span><span class="badge">${p.k}</span>${p.open?'':'<span class="flair">em produção</span>'}</div>
-<h2>${p.t}</h2><p>${p.r}</p>
+<h2>${p.t}</h2><p>${p.r}</p>${p.src?`<p class="small"><a href="${p.src}" target="_blank" rel="noopener">Ver fonte conferida ↗</a></p>`:''}
 <div class="thumb"><span>${p.k}</span></div>
 ${actionBar(p.t,p.open)}</div>`}).join('');
 document.getElementById('none').hidden=list.length>0}
