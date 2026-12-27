@@ -49,8 +49,9 @@ header{position:fixed;inset:0 0 auto;height:54px;background:rgba(24,28,31,.92);b
 .flair{border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12px}
 .post h2{font-family:Oxanium,sans-serif;font-size:21px;line-height:1.25;margin:8px 0 6px}
 .post p{color:#c8ccce;line-height:1.55;margin:0 0 12px}
-.thumb{height:150px;border-radius:16px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin:4px 0 12px;background:radial-gradient(600px 200px at 20% 0%,#3a2417,transparent),linear-gradient(135deg,#1f2428,#12161a)}
-.thumb span{font-family:Oxanium,sans-serif;font-weight:800;font-size:clamp(30px,6vw,52px);letter-spacing:2px;color:var(--gold);text-shadow:0 2px 18px rgba(255,69,0,.45)}
+.thumb{aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);overflow:hidden;margin:4px 0 12px;background:#12161a}
+.thumb img,.tema-home{width:100%;height:100%;display:block;object-fit:cover}
+.tema-home{height:auto;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);margin:16px 0}
 /* barra de ações com votos em pílula */
 .actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:2px;background:var(--field);border-radius:999px;padding:3px 6px}
@@ -150,7 +151,7 @@ footer button{background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);color:#f
 <button class="ghost" onclick="showHome(event)">← Voltar ao feed</button>
 <p class="pmeta" style="margin-top:16px"><span class="dot" style="background:#ffb000">IA</span><b>IA e Agentes</b><span>·</span><span>Útil no celular</span><span class="badge">AGENTE</span><span>· 4 min de leitura</span></p>
 <h1>7 comandos da IA do WhatsApp que economizam seu tempo</h1>
-<div class="author"><img class="avatar" src="avatar.jpg" alt="Andre Ricardo"><div><b style="color:var(--txt)">Andre Ricardo</b><br>@oficialandrericardo · prévia para aprovação</div></div>
+<div class="author"><img class="avatar" src="avatar.jpg" alt="Andre Ricardo"><div><b style="color:var(--txt)">Andre Ricardo</b><br>@oficialandrericardo · prévia para aprovação</div></div><img class="tema-home" src="comandos-ia-whatsapp/tema.jpg" alt="Balões de conversa com comandos de IA">
 <p><b>Resposta direta:</b> abra a Meta AI no seu WhatsApp, cole um dos comandos abaixo trocando o trecho entre colchetes, e ela faz o trabalho pesado para você. Não precisa instalar outro aplicativo nem pagar nada para testar.</p>
 <p><b>Passo a passo:</b> 1) Abra o WhatsApp. 2) Toque no ícone da Meta AI ou na busca e escolha a Meta AI. 3) Cole o comando. 4) Confira a resposta antes de usar — IA pode errar, principalmente número, preço e data.</p>
 <div id="cmds"></div>
@@ -213,7 +214,7 @@ const list=posts.filter(p=>(active=="Todas"||p.c==active)&&(p.t+" "+p.r+" "+p.c)
 document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);return `<div class="post">
 <div class="pmeta"><span class="dot" style="background:${c.c}">${c.i}</span><b>${p.c}</b><span>·</span><span>u/oficialandrericardo</span><span>·</span><span>${p.min} min de leitura</span><span class="badge">${p.k}</span></div>
 <h2>${p.t}</h2><p>${p.r}</p>${p.src?`<p class="small"><a href="${p.src}" target="_blank" rel="noopener">Ver fonte conferida ↗</a></p>`:''}
-<div class="thumb"><span>${p.k}</span></div>
+<div class="thumb"><img src="${p.slug}/tema.jpg" alt="Imagem do tema: ${p.t}" loading="lazy"></div>
 ${actionBar(p.t,p.open,p.slug)}</div>`}).join('');
 document.getElementById('none').hidden=list.length>0}
 function setComm(c){active=c;renderComms();renderFeed();scrollTo(0,0)}
