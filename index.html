@@ -262,7 +262,7 @@ document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);retur
 ${actionBar(p.t,p.open,p.slug)}</div>`}).join('');
 document.getElementById('none').hidden=list.length>0}
 function setComm(c){active=c;renderComms();renderFeed();scrollTo(0,0)}
-function filterCards(){renderFeed();const v=document.getElementById('q').value.trim();history.replaceState(null,'',v?'?q='+encodeURIComponent(v):location.pathname)}
+function filterCards(){renderFeed();const v=document.getElementById('q').value.trim();history.replaceState(history.state,'',v?'?q='+encodeURIComponent(v):location.pathname)}
 function quickQ(v){document.getElementById('q').value=v;filterCards()}
 function setTab(t){document.getElementById('sort-alta').classList.toggle('on',t=='alta');document.getElementById('sort-novos').classList.toggle('on',t=='novos');renderFeed()}
 function votePost(el,dir){const bar=el.closest('.pill');const was=el.classList.contains(dir+'-on');
@@ -272,8 +272,10 @@ function savedList(){try{return JSON.parse(localStorage.getItem('salvos')||'[]')
 function isSaved(slug){return savedList().includes(slug)}
 function savePost(el,slug){let l=savedList();const on=l.includes(slug);l=on?l.filter(x=>x!==slug):[...l,slug];try{localStorage.setItem('salvos',JSON.stringify(l))}catch(e){}el.textContent=on?'🔖 Salvar':'✅ Salvo'}
 function votePoll(el){document.querySelectorAll('.poll button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel');document.getElementById('pollmsg').textContent='Obrigado! Sua resposta ficou só neste aparelho.';try{localStorage.setItem('enquete-ia-whatsapp',el.textContent)}catch(e){}}
-function openArt(){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0)}
-function showHome(e){e.preventDefault();document.getElementById('home').style.display='grid';document.querySelector('.chips').style.display='';document.getElementById('artigo').classList.remove('open');scrollTo(0,0)}
+let previewHistory=false;function openArt(fromHistory){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0);if(!fromHistory&&!previewHistory){history.pushState({oficialAndrePreview:true},'',location.pathname+location.search+'#artigo');previewHistory=true}}
+function closePreview(){document.getElementById('home').style.display='grid';document.querySelector('.chips').style.display='';document.getElementById('artigo').classList.remove('open');previewHistory=false;scrollTo(0,0)}
+function showHome(e){if(e)e.preventDefault();if(previewHistory){history.back();return}closePreview()}
+addEventListener('popstate',function(e){if(e.state&&e.state.oficialAndrePreview){previewHistory=true;openArt(true)}else if(previewHistory){closePreview()}})
 const SITE='https://oficialandrericardo.github.io/';
 let shareData={title:'oficialandrericardo',url:'https://oficialandrericardo.github.io/'};
 function shareText(){return '🤯 '+shareData.title+'\nSegue @oficialandrericardo 👊'}
