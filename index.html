@@ -302,7 +302,7 @@ let commentData={slug:'',title:'',question:''};
 function ensureCommentPop(){
  if(document.getElementById('comment-pop'))return;
  const d=document.createElement('div');d.id='comment-pop';d.className='comment-pop';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Comentar');
- d.innerHTML=`<div class="comment-sheet"><div class="share-grab"></div><h3>💬 Comentar</h3><p class="comment-title" id="comment-title"></p><p class="comment-question" id="comment-question"></p><textarea id="comment-text" maxlength="500" placeholder="Escreva sua resposta aqui..."></textarea><p class="comment-note">Ao tocar no botão, copio sua resposta e abro meu Instagram para você colar no comentário ou no direct. Nada é publicado sozinho.</p><div class="comment-actions"><button class="comment-send" onclick="sendCommentInstagram()">Responder no Instagram</button><button class="comment-cancel" onclick="closeComment()">Cancelar</button></div></div>`;
+ d.innerHTML=`<div class="comment-sheet"><div class="share-grab"></div><h3>💬 Comentar</h3><p class="comment-title" id="comment-title"></p><p class="comment-question" id="comment-question"></p><textarea id="comment-text" maxlength="500" placeholder="Escreva sua resposta aqui..."></textarea><p class="comment-note">Você comenta com a sua própria conta no Instagram — sem cadastro nem senha neste site. Não cole link, telefone, Pix, senha ou código. Ao tocar no botão, copio sua resposta e abro meu Instagram para você colar; nada é publicado sozinho e o comentário segue as regras e os filtros do Instagram.</p><div class="comment-actions"><button class="comment-send" onclick="sendCommentInstagram()">Responder no Instagram</button><button class="comment-cancel" onclick="closeComment()">Cancelar</button></div></div>`;
  d.addEventListener('click',e=>{if(e.target===d)closeComment()});
  document.body.appendChild(d);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeComment()});
@@ -325,10 +325,25 @@ function saveCommentDraft(){
  return v;
 }
 function closeComment(){saveCommentDraft();const d=document.getElementById('comment-pop');if(d)d.classList.remove('open')}
+
+function validateCommentSafety(answer){
+ const raw=String(answer||'').trim();
+ const norm=raw.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/@/g,'a').replace(/0/g,'o').replace(/1/g,'i').replace(/3/g,'e').replace(/4/g,'a').replace(/5/g,'s').replace(/\$/g,'s');
+ if(/(https?:\/\/|www\.|\b[a-z0-9-]+\.(com|net|org|io|br|me|ly|gg|xyz|top|click)\b)/i.test(raw))return 'Tire o link para comentar com segurança 🔒';
+ if(/[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(raw))return 'Tire o e-mail para proteger você 🔒';
+ if(/(?:\d[\s().-]?){8,}\d/.test(raw))return 'Tire telefone, CPF ou número longo para proteger você 🔒';
+ if(/\b(senha|codigo de verificacao|chave pix|meu pix|manda pix|faz pix|cartao de credito)\b/.test(norm))return 'Não compartilhe senha, código, Pix ou cartão 🔒';
+ if(/\b(porra|caralho|merda|puta|puto|foda|foder|buceta|viado|bicha|retardado|imbecil|idiota|otario|vagabundo|vagabunda|safado|safada|corno|arrombado|desgracado)\b/.test(norm)||/\b(filho da puta|vai se foder|vou te matar|te mato)\b/.test(norm))return 'Vamos manter o respeito, sem ofensa 🙏';
+ if(/(.)\1{7,}/.test(raw)||/\b(\w+)(?:\s+\1){3,}\b/i.test(norm))return 'Parece spam repetido — escreva do seu jeito 😄';
+ if((raw.match(/#/g)||[]).length>3||(raw.match(/@/g)||[]).length>2)return 'Menos hashtag e marcação, mais conversa 😄';
+ const letters=raw.replace(/[^A-Za-zÀ-ÿ]/g,'');const caps=raw.replace(/[^A-ZÀ-Þ]/g,'');
+ if(letters.length>20&&caps.length/letters.length>0.75)return 'Escreva sem gritar em caixa alta 😄';
+ return '';
+}
 async function sendCommentInstagram(){
  const answer=saveCommentDraft();
  const ta=document.getElementById('comment-text');
- if(!answer){shareToast('Escreva sua resposta primeiro 😄');ta.focus();return}
+ if(!answer){shareToast('Escreva sua resposta primeiro 😄');ta.focus();return} const blocked=validateCommentSafety(answer); if(blocked){shareToast(blocked);ta.focus();return}
  const text=commentData.question+'\n'+answer+'\n'+SITE+commentData.slug+'/';
  let ok=false;
  try{await navigator.clipboard.writeText(text);ok=true}catch(e){}
