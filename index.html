@@ -1,10 +1,205 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>Meu Site</title>
-</head>
-<body>
-  <h1>Olá, mundo! Meu site está no ar.</h1>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>oficialandrericardo — útil no celular, IA e segurança</title>
+<meta name="description" content="Passo a passo simples para você usar melhor o celular, IA grátis e proteger suas contas. Por Andre Ricardo, @oficialandrericardo.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@700;800&family=Chakra+Petch:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1113;--card:#181c1f;--field:#1f2428;--line:#343536;--txt:#d7dadc;--mut:#9aa0a3;--orange:#ff4500;--blue:#7193ff;--gold:#ffb000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:'Chakra Petch',system-ui,sans-serif;padding:56px 0 70px}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}
+/* ===== topo fixo, estilo fórum escuro ===== */
+header{position:fixed;inset:0 0 auto;height:56px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:0 16px;z-index:20}
+.burger{font-size:20px;padding:6px 8px;border-radius:50%}.burger:hover{background:var(--field)}
+.logo{display:flex;align-items:center;gap:9px;font-family:Oxanium,sans-serif;font-weight:800;font-size:18px;white-space:nowrap}
+.logo img,.avatar{border-radius:50%;border:2px solid var(--orange);object-fit:cover}
+.logo img{width:36px;height:36px}
+.searchbox{flex:1;max-width:640px;margin:auto;display:flex;align-items:center;gap:8px;background:var(--field);border:1px solid transparent;border-radius:999px;padding:0 16px}
+.searchbox:hover,.searchbox:focus-within{border-color:var(--line);background:var(--card)}
+.searchbox input{flex:1;background:none;border:0;outline:0;color:var(--txt);padding:10px 0;font:inherit}
+.follow{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);color:#fff;border-radius:999px;padding:9px 16px;font-weight:700;white-space:nowrap}
+/* ===== grade 3 colunas ===== */
+.wrap{max-width:1320px;margin:auto;display:grid;grid-template-columns:248px minmax(0,1fr) 320px;gap:0;padding:0 16px}
+.left{position:sticky;top:56px;height:calc(100vh - 126px);overflow:auto;border-right:1px solid var(--line);padding:16px 14px 16px 2px}
+.left h4{font-family:'Share Tech Mono',monospace;color:var(--mut);font-size:12px;letter-spacing:1.5px;margin:18px 8px 8px;text-transform:uppercase}
+.navitem{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:9px 10px;border-radius:10px;font-weight:600}
+.navitem:hover{background:var(--field)}.navitem.on{background:var(--field)}
+.navitem .ic{width:22px;text-align:center;font-size:17px}
+.comm{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:8px 10px;border-radius:10px;font-weight:600}
+.comm:hover,.comm.on{background:var(--field)}.comm.on{color:var(--gold)}
+.dot{width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;font-family:Oxanium,sans-serif;font-weight:800;font-size:13px;color:#0e1113}
+.left .small{padding:0 10px}
+/* ===== feed central ===== */
+.feedcol{padding:18px 22px;min-width:0}
+.sortbar{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.sort{background:var(--field);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+.sort.on{background:var(--txt);color:#0e1113}
+.post{border-top:1px solid var(--line);padding:14px 10px 12px;border-radius:14px}
+.post:hover{background:#13181b}
+.pmeta{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.pmeta .dot{width:24px;height:24px;font-size:11px}
+.pmeta b{color:var(--txt)}
+.badge{color:#0e1113;background:var(--gold);border-radius:999px;padding:2px 9px;font-weight:700;font-family:'Share Tech Mono',monospace;font-size:12px}
+.flair{border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12px}
+.post h2{font-family:Oxanium,sans-serif;font-size:21px;line-height:1.25;margin:8px 0 6px}
+.post p{color:#c8ccce;line-height:1.55;margin:0 0 12px}
+.thumb{height:150px;border-radius:16px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin:4px 0 12px;background:radial-gradient(600px 200px at 20% 0%,#3a2417,transparent),linear-gradient(135deg,#1f2428,#12161a)}
+.thumb span{font-family:Oxanium,sans-serif;font-weight:800;font-size:clamp(30px,6vw,52px);letter-spacing:2px;color:var(--gold);text-shadow:0 2px 18px rgba(255,69,0,.45)}
+/* barra de ações com votos em pílula */
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:2px;background:var(--field);border-radius:999px;padding:3px 6px}
+.pill button{border-radius:999px;padding:5px 9px;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.pill button:hover{background:#2a3138}
+.vote.up-on{color:var(--orange)}.vote.down-on{color:var(--blue)}
+.pill .sep{width:1px;height:18px;background:var(--line)}
+.read{background:var(--orange);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700}
+.read:disabled{background:var(--field);color:var(--mut)}
+/* ===== coluna direita ===== */
+.right{padding:18px 0 18px 6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.panel h3{font-family:Oxanium,sans-serif;margin:0 0 12px;font-size:16px}
+.pop{display:flex;align-items:center;gap:10px;padding:8px 6px;border-radius:10px;width:100%;text-align:left;font-weight:600}
+.pop:hover{background:var(--field)}.pop small{display:block;color:var(--mut);font-weight:500}
+.poll button{display:block;width:100%;margin:8px 0;background:var(--field);border:1px solid var(--line);border-radius:999px;padding:10px 14px;text-align:left;font-weight:600}
+.poll button.sel{border-color:var(--gold);color:var(--gold)}
+.small{color:var(--mut);font-size:13px;line-height:1.5}
+.about{text-align:center}.about img{width:82px;height:82px}.about .name{font-family:Oxanium,sans-serif;font-size:20px;font-weight:800;margin-top:8px}
+.btn{display:inline-block;background:var(--orange);color:#fff;border-radius:999px;padding:9px 16px;font-weight:700}
+/* ===== rodapé fixo ===== */
+footer{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:8px 12px;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:nowrap;z-index:20}
+footer a{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;white-space:nowrap;flex:0 1 auto;min-width:0;text-align:center}
+footer a:hover{border-color:var(--orange);color:var(--gold)}
+/* ===== artigo ===== */
+article{display:none;max-width:760px;margin:auto;padding:22px 18px 30px}article.open{display:block}
+article h1{font-family:Oxanium,sans-serif;font-size:clamp(28px,5vw,42px);line-height:1.12}
+article p,article li{line-height:1.7;font-size:17px}
+.author{display:flex;gap:12px;align-items:center;color:var(--mut)}.author img{width:46px;height:46px}
+.cmd{background:var(--field);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:14px 16px;margin:14px 0}
+.cmd b{color:var(--gold)}.copy{float:right;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700}
+.ghost{background:var(--field);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700}
+.chips{display:none;gap:8px;overflow:auto;padding:12px 16px 0}
+.chips button{white-space:nowrap;background:var(--field);border-radius:999px;padding:7px 13px;font-weight:700}
+.chips button.on{background:var(--orange);color:#fff}
+@media(max-width:1080px){.wrap{grid-template-columns:220px minmax(0,1fr)}.right{display:none}}
+@media(max-width:760px){body{padding-bottom:46px}.wrap{grid-template-columns:1fr;padding:0 8px}.left{display:none}.chips{display:flex}.logo span{display:none}.feedcol{padding:12px 6px}.follow{padding:8px 12px}footer{padding:5px 6px;gap:5px;flex-wrap:nowrap}footer a{flex:1 1 0;padding:5px 4px;font-size:12px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+</style></head><body>
+<header>
+<button class="burger" aria-label="Menu">☰</button>
+<a class="logo" href="#" onclick="showHome(event)"><img src="avatar.jpg" alt="Foto de Andre Ricardo"><span>oficialandrericardo</span></a>
+<label class="searchbox">🔍<input id="q" type="search" placeholder="Buscar no oficialandrericardo" aria-label="Buscar no site" oninput="filterCards()"></label>
+<a class="follow" href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">Seguir no Instagram</a>
+</header>
+
+<nav class="chips" id="chips"></nav>
+<main class="wrap" id="home">
+<aside class="left">
+<button class="navitem on" onclick="setComm('Todas')"><span class="ic">🏠</span>Início</button>
+<button class="navitem" onclick="setTab('alta')"><span class="ic">🔥</span>Em alta</button>
+<button class="navitem" onclick="setTab('novos')"><span class="ic">🆕</span>Novos</button>
+<h4>Comunidades</h4><div id="comms"></div>
+<p class="small">Um artigo rico por dia: um dia útil no celular, outro teoria investigada ou bastidor de big tech.</p>
+</aside>
+
+<section class="feedcol">
+<div class="sortbar">
+<button class="sort on" id="sort-alta" onclick="setTab('alta')">🔥 Em alta ▾</button>
+<button class="sort" id="sort-novos" onclick="setTab('novos')">🆕 Novos</button>
+</div>
+<div id="feed"></div>
+<p class="small" id="none" hidden>Nada encontrado. Tente outra palavra.</p>
+</section>
+
+<aside class="right">
+<div class="panel"><h3>Comunidades em destaque</h3><div id="popular"></div></div>
+<div class="panel poll"><h3>🗳️ Enquete do dia</h3><p>Você já usa a IA do WhatsApp?</p>
+<button onclick="votePoll(this)">Uso todo dia</button><button onclick="votePoll(this)">Já testei uma vez</button><button onclick="votePoll(this)">Nem sabia que tinha</button>
+<p class="small" id="pollmsg">Resposta só neste aparelho, nesta prévia. Nenhum número inventado.</p></div>
+<div class="panel about"><img class="avatar" src="avatar.jpg" alt="Andre Ricardo"><div class="name">Andre Ricardo</div>
+<p class="small">@oficialandrericardo<br>Dicas simples para você economizar tempo, proteger o celular e usar IA grátis — passo a passo, sem enrolação.</p>
+<a class="btn" href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">Seguir no Instagram</a></div>
+</aside>
+</main>
+
+<article id="artigo">
+<button class="ghost" onclick="showHome(event)">← Voltar ao feed</button>
+<p class="pmeta" style="margin-top:16px"><span class="dot" style="background:#ffb000">IA</span><b>IA e Agentes</b><span>·</span><span>Útil no celular</span><span class="badge">AGENTE</span><span>· 4 min de leitura</span></p>
+<h1>7 comandos da IA do WhatsApp que economizam seu tempo</h1>
+<div class="author"><img class="avatar" src="avatar.jpg" alt="Andre Ricardo"><div><b style="color:var(--txt)">Andre Ricardo</b><br>@oficialandrericardo · prévia para aprovação</div></div>
+<p><b>Resposta direta:</b> abra a Meta AI no seu WhatsApp, cole um dos comandos abaixo trocando o trecho entre colchetes, e ela faz o trabalho pesado para você. Não precisa instalar outro aplicativo nem pagar nada para testar.</p>
+<p><b>Passo a passo:</b> 1) Abra o WhatsApp. 2) Toque no ícone da Meta AI ou na busca e escolha a Meta AI. 3) Cole o comando. 4) Confira a resposta antes de usar — IA pode errar, principalmente número, preço e data.</p>
+<div id="cmds"></div>
+<h2 style="font-family:Oxanium">Limite honesto</h2>
+<p>Comando não é mágica: quanto mais claro você escrever o que quer, melhor a resposta. Nunca cole senha, código de verificação, número de cartão ou dado pessoal na conversa com a IA.</p>
+<p><b>Gostou?</b> Salve esta página e compartilhe com quem vive sem tempo. No Instagram <b>@oficialandrericardo</b> tem o passo a passo em vídeo toda semana.</p>
+<div class="actions" id="art-actions"></div>
+</article>
+
+<footer>
+<a href="https://www.instagram.com/oficialandrericardo" target="_blank" rel="noopener">📷 Instagram</a>
+<a href="https://www.youtube.com/@oficialandrericardo" target="_blank" rel="noopener">▶️ YouTube</a>
+<a href="https://br.linkedin.com/in/oficialandrericardo" target="_blank" rel="noopener">💼 LinkedIn</a>
+</footer>
+<script>
+const comms=[
+{n:"Útil no Celular",i:"📱",c:"#7ee787",d:"Truque que resolve no aparelho"},
+{n:"IA e Agentes",i:"IA",c:"#ffb000",d:"IA grátis trabalhando por você"},
+{n:"Big Techs",i:"BT",c:"#79c0ff",d:"Bastidor das gigantes"},
+{n:"Teorias Investigadas",i:"🔎",c:"#d2a8ff",d:"Fato separado de boato"},
+{n:"Segurança",i:"🛡️",c:"#ff7b72",d:"Proteja conta, Pix e CPF"},
+{n:"Bitcoin e Futuro",i:"₿",c:"#ffa657",d:"Dinheiro e o que vem aí"}];
+let active="Todas";
+const posts=[
+{c:"IA e Agentes",t:"7 comandos da IA do WhatsApp que economizam seu tempo",r:"Comandos prontos para copiar e colar na Meta AI: resumir, organizar, revisar e planejar sem instalar nada.",k:"AGENTE",min:4,open:true},
+{c:"Teorias Investigadas",t:"O celular escuta sua conversa para mostrar anúncio?",r:"O que dizem, o que é fato com fonte, o que falta provar — e o ajuste prático para você conferir hoje.",k:"ESCUTA",min:5},
+{c:"Segurança",t:"4 funções do Celular Seguro que você precisa ligar",r:"Passo a passo toque por toque para proteger aparelho, conta e Pix se o celular sumir.",k:"SEGURO",min:4},
+{c:"Big Techs",t:"O que o Google sabe de você — e onde conferir",r:"Os registros que ficam na sua conta e os botões certos para pausar e apagar.",k:"GOOGLE",min:5},
+{c:"Segurança",t:"2 conferências grátis no Banco Central para proteger seu CPF",r:"Veja se abriram conta no seu nome e trave o que não foi você.",k:"TRAVA",min:3},
+{c:"Bitcoin e Futuro",t:"Daqui a 1 ano, o que a IA já fará sozinha no seu celular?",r:"O que já existe, o que está a caminho e o que ainda é promessa.",k:"FUTURO",min:5}];
+const cmds=[
+["Resumir texto longo","Resuma este texto em 5 linhas simples, mantendo datas e valores: [cole o texto]"],
+["Organizar a semana","Monte uma lista de tarefas para minha semana a partir disto, por ordem de urgência: [cole suas tarefas]"],
+["Revisar mensagem","Revise esta mensagem deixando educada e curta, sem mudar o sentido: [cole a mensagem]"],
+["Explicar como para criança","Explique [assunto] em linguagem bem simples, com um exemplo do dia a dia."],
+["Comparar antes de comprar","Compare [produto A] e [produto B] para quem usa o celular para [seu uso]. Liste prós, contras e para quem cada um serve. Não invente preço."],
+["Criar roteiro de estudo","Crie um plano de 7 dias, 20 minutos por dia, para eu aprender [assunto] do zero."],
+["Transformar áudio em lista","Vou colar a transcrição de um áudio. Transforme em lista do que preciso fazer, com prazos: [cole a transcrição]"]];
+const commOf=n=>comms.find(c=>c.n===n)||{i:"•",c:"#9aa0a3"};
+function actionBar(title,open){
+return `<div class="actions">
+<span class="pill" role="group" aria-label="Votar">
+<button class="vote" aria-label="Voto positivo" onclick="votePost(this,'up')">▲</button><span class="sep"></span><button class="vote" aria-label="Voto contrário" onclick="votePost(this,'down')">▼</button></span>
+<span class="pill"><button onclick="${open?'openArt()':''}" aria-label="Comentários">💬 Comentar</button></span>
+<span class="pill"><button onclick="shareArt('${title}')">↗ Compartilhar</button></span>
+<span class="pill"><button onclick="savePost(this)">🔖 Salvar</button></span>
+${open?`<button class="read" onclick="openArt()">Ler e fazer</button>`:`<button class="read" disabled>Em produção</button>`}
+</div>`}
+function renderComms(){
+document.getElementById('comms').innerHTML=comms.map(c=>`<button class="comm ${c.n==active?'on':''}" onclick="setComm('${c.n}')"><span class="dot" style="background:${c.c}">${c.i}</span>${c.n}</button>`).join('');
+document.getElementById('popular').innerHTML=comms.map(c=>`<button class="pop" onclick="setComm('${c.n}')"><span class="dot" style="background:${c.c}">${c.i}</span><span>${c.n}<small>${c.d}</small></span></button>`).join('');
+document.getElementById('chips').innerHTML=[{n:"Todas"},...comms].map(c=>`<button class="${c.n==active?'on':''}" onclick="setComm('${c.n}')">${c.n}</button>`).join('')}
+function renderFeed(){
+const q=document.getElementById('q').value.toLowerCase();
+const list=posts.filter(p=>(active=="Todas"||p.c==active)&&(p.t+" "+p.r+" "+p.c).toLowerCase().includes(q));
+document.getElementById('feed').innerHTML=list.map(p=>{const c=commOf(p.c);return `<div class="post">
+<div class="pmeta"><span class="dot" style="background:${c.c}">${c.i}</span><b>${p.c}</b><span>·</span><span>u/oficialandrericardo</span><span>·</span><span>${p.min} min de leitura</span><span class="badge">${p.k}</span>${p.open?'':'<span class="flair">em produção</span>'}</div>
+<h2>${p.t}</h2><p>${p.r}</p>
+<div class="thumb"><span>${p.k}</span></div>
+${actionBar(p.t,p.open)}</div>`}).join('');
+document.getElementById('none').hidden=list.length>0}
+function setComm(c){active=c;renderComms();renderFeed();scrollTo(0,0)}
+function filterCards(){renderFeed()}
+function setTab(t){document.getElementById('sort-alta').classList.toggle('on',t=='alta');document.getElementById('sort-novos').classList.toggle('on',t=='novos');renderFeed()}
+function votePost(el,dir){const bar=el.closest('.pill');const was=el.classList.contains(dir+'-on');
+bar.querySelectorAll('.vote').forEach(b=>b.classList.remove('up-on','down-on'));
+if(!was)el.classList.add(dir+'-on')}
+function savePost(el){const on=el.textContent.includes('Salvo');el.textContent=on?'🔖 Salvar':'✅ Salvo'}
+function votePoll(el){document.querySelectorAll('.poll button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel');document.getElementById('pollmsg').textContent='Obrigado! Sua resposta ficou só neste aparelho nesta prévia.'}
+function openArt(){document.getElementById('home').style.display='none';document.querySelector('.chips').style.display='none';document.getElementById('artigo').classList.add('open');scrollTo(0,0)}
+function showHome(e){e.preventDefault();document.getElementById('home').style.display='grid';document.querySelector('.chips').style.display='';document.getElementById('artigo').classList.remove('open');scrollTo(0,0)}
+async function shareArt(t){const data={title:t,text:t+' — @oficialandrericardo',url:location.href};
+if(navigator.share){try{await navigator.share(data)}catch(e){}}else{await navigator.clipboard.writeText(data.text+' '+data.url);alert('Texto copiado para compartilhar 👊')}}
+document.getElementById('cmds').innerHTML=cmds.map((c,i)=>`<div class="cmd"><button class="copy" onclick="navigator.clipboard.writeText(this.nextElementSibling.nextElementSibling.textContent);this.textContent='Copiado ✅'">Copiar</button><b>${i+1}. ${c[0]}</b><p style="margin:8px 0 0">“${c[1]}”</p></div>`).join('');
+document.getElementById('art-actions').innerHTML=actionBar('7 comandos da IA do WhatsApp que economizam seu tempo',false).replace('Em produção','Compartilhar no Instagram').replace('disabled','onclick="window.open(\'https://www.instagram.com/oficialandrericardo\',\'_blank\')"');
+renderComms();renderFeed();
+</script></body></html>
