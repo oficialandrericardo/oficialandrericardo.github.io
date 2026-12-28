@@ -104,7 +104,7 @@ function openShare(title,slug){
  ensureSharePop();
  const c=document.querySelector('link[rel=canonical]');
  const base=slug?('https://oficialandrericardo.github.io/'+slug+'/'):(c?c.href:location.href.split('?')[0]);
- shareData={title:title||document.title.split(' | ')[0].split(' — ')[0],url:base+'?utm_source=compartilhar&utm_medium=share&utm_campaign=divulgar'};
+ shareData={title:title||document.title.split(' | ')[0],url:base+'?utm_source=compartilhar&utm_medium=share&utm_campaign=divulgar'};
  document.getElementById('share-title').textContent=shareData.title;
  document.getElementById('share-pop').classList.add('open');
 }
@@ -120,7 +120,7 @@ async function shareTo(where){
  if(where==='copy'){closeShare();shareToast(await copyShareLink()?'Link copiado ✅':'Não consegui copiar 😕');return}
  if(where==='instagram'){
    closeShare();
-   try{const r=await fetch('../stories-site.webp');const b=await r.blob();const file=new File([b],'oficialandrericardo-stories.webp',{type:b.type||'image/webp'});
+   try{const r=await fetch('../stories-site.webp');if(!r.ok)throw new Error('arte');const b=await r.blob();if(!b||!b.size)throw new Error('arte');const file=new File([b],'oficialandrericardo-stories.webp',{type:b.type||'image/webp'});
     if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'oficialandrericardo',text:text+'\n'+url,url});return}}catch(err){if(err&&err.name==='AbortError')return}
    if(navigator.share){try{await navigator.share({title:shareData.title,text,url});return}catch(err){if(err&&err.name==='AbortError')return}}
    shareToast(await copyShareLink()?'Link copiado — cole nos Stories 📸':'Abra no celular para compartilhar 📸');return;
