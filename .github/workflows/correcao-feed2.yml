@@ -1,0 +1,35 @@
+name: Correcao feed 2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  corrigir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mover campo oculto para dentro do cabecalho
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          alterados=[]
+          for p in sorted(Path('.').rglob('*.html')):
+              if '.github' in p.parts: continue
+              s=p.read_text(encoding='utf-8',errors='ignore'); o=s
+              for ident in ('q','searchInput','busca'):
+                  tag=f'<input id="{ident}" type="hidden" value="">'
+                  if f"getElementById('{ident}')" in s:
+                      s=s.replace(tag,'')
+                      if f'id="{ident}"' not in s:
+                          s=s.replace('</header>',tag+'</header>',1)
+              if s!=o:
+                  p.write_text(s,encoding='utf-8'); alterados.append(str(p))
+          print('Alterados:',alterados)
+          PY
+      - name: Publicar na main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/correcao-feed2.yml
+          git add -A
+          if git diff --cached --quiet; then echo "Sem mudancas"; else git commit -m "Feed da home volta com campo oculto no cabecalho, sem busca visivel" && git push; fi
