@@ -1,0 +1,36 @@
+name: Ajuste cabecalho
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ajustar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ajustar largura da barra e esconder ordenacao solta
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          arquivos=[p for p in sorted(Path('.').rglob('*.html')) if '.github' not in p.parts]
+          alterados=0; problemas=[]
+          for p in arquivos:
+              s=p.read_text(encoding='utf-8',errors='ignore'); o=s
+              s=s.replace('#site-header{position:fixed;','#site-header{display:block!important;width:100%;position:fixed;')
+              s=s.replace('.sh-bar{height:64px;','.sh-bar{width:100%;height:64px;')
+              s=s.replace('.categories,.catbar{display:none!important}','.categories,.catbar,.sortbar{display:none!important}')
+              if 'id="sh-photo"' not in s or 'aria-controls="sh-panel"' not in s: problemas.append(str(p)+' sem foto-botao')
+              if '☰ Menu' in s or 'menu-site-js' in s: problemas.append(str(p)+' com menu antigo')
+              if s!=o:
+                  p.write_text(s,encoding='utf-8'); alterados+=1
+          print('HTML total:',len(arquivos),'alterados:',alterados)
+          print('Segurada existe:',Path('ia-acertou-senha-olhando-polegar').exists())
+          print('Problemas:',problemas)
+          PY
+      - name: Publicar na main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/ajuste-cabecalho.yml
+          git add -A
+          if git diff --cached --quiet; then echo "Sem mudancas"; else git commit -m "Ajusta barra preta total e esconde ordenacao solta da home" && git push; fi
