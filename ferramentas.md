@@ -25,6 +25,7 @@ Marque o que já fez. Fica salvo neste aparelho.
 Digite uma senha de teste. Ela **não sai do seu aparelho** e não é salva. Nunca digite senha de banco em site nenhum, nem aqui: use uma parecida só para testar o tamanho.
 
 <p><input id="senha" type="password" placeholder="Senha de teste" autocomplete="off" style="width:100%;min-height:48px;background:#000;color:#e6e8eb;border:1px solid #333;border-radius:12px;padding:12px;font:inherit"></p>
+<div style="height:12px;background:#1f1f1f;border-radius:999px;overflow:hidden;margin:12px 0"><div id="senha-barra" style="height:100%;width:0;background:#ef4444;border-radius:999px;transition:width .25s,background .25s"></div></div>
 <p id="senha-resumo">Digite para ver a força.</p>
 <p><button type="button" id="senha-limpar">Apagar o que digitei</button></p>
 
@@ -40,6 +41,6 @@ function atualiza(){var n=0;boxes.forEach(function(b){if(b.checked)n++});res.tex
 boxes.forEach(function(b){b.checked=localStorage.getItem('check-'+b.dataset.k)==='1';b.addEventListener('change',function(){localStorage.setItem('check-'+b.dataset.k,b.checked?'1':'0');atualiza()})});atualiza();
 var s=document.getElementById('senha'),sr=document.getElementById('senha-resumo');
 s.addEventListener('input',function(){var v=s.value,p=0;if(v.length>=8)p++;if(v.length>=12)p++;if(/[a-z]/.test(v)&&/[A-Z]/.test(v))p++;if(/\d/.test(v))p++;if(/[^A-Za-z0-9]/.test(v))p++;
-sr.textContent=!v?'Digite para ver a força.':(p<=2?'Fraca: aumente o tamanho e misture letra, número e símbolo.':p<=3?'Média: maior fica melhor, 12 caracteres ou mais.':'Forte no formato. Não repita essa senha em outro lugar.')});
-document.getElementById('senha-limpar').addEventListener('click',function(){s.value='';sr.textContent='Apagado deste aparelho.';s.focus()});})();
+var barra=document.getElementById('senha-barra');barra.style.width=(!v?0:p<=2?33:p<=3?66:100)+'%';barra.style.background=p<=2?'#ef4444':p<=3?'#facc15':'#22c55e';sr.textContent=!v?'Digite para ver a força.':(p<=2?'🔴 Fraca: aumente o tamanho e misture letra, número e símbolo.':p<=3?'🟡 Média: maior fica melhor, 12 caracteres ou mais.':'🟢 Forte no formato. Não repita essa senha em outro lugar.')});
+document.getElementById('senha-limpar').addEventListener('click',function(){s.value='';document.getElementById('senha-barra').style.width='0';sr.textContent='Apagado deste aparelho.';s.focus()});})();
 </script>
