@@ -9,7 +9,7 @@ categoria: Segurança
 badge: PIX
 minutos: 2
 pergunta: Você já conferiu seu limite noturno do Pix? 🔐
-image: /pix-protegido-limite-noturno/og.jpg
+image: /assets/og/pix-protegido-limite-noturno.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

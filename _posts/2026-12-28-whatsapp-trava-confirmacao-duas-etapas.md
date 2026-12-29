@@ -9,7 +9,7 @@ categoria: Segurança
 badge: TRAVA
 minutos: 2
 pergunta: Você já ligou a confirmação em duas etapas do WhatsApp? 🔐
-image: /whatsapp-trava-confirmacao-duas-etapas/og.jpg
+image: /assets/og/whatsapp-trava-confirmacao-duas-etapas.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

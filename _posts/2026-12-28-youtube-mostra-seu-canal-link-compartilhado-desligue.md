@@ -9,7 +9,7 @@ categoria: Segurança
 badge: YOUTUBE
 minutos: 5
 pergunta: Você já mandou link de vídeo achando que era só o vídeo? 👀
-image: /youtube-mostra-seu-canal-link-compartilhado-desligue/og.jpg
+image: /assets/og/youtube-mostra-seu-canal-link-compartilhado-desligue.jpg
 relacionados:
 - href: ../o-que-google-sabe-de-voce/
   titulo: O que o Google sabe de você — e onde conferir
