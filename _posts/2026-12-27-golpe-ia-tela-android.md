@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: ALERTA IA
 minutos: 4
 pergunta: Você já deu permissão de Acessibilidade para algum aplicativo sem saber para quê? 👀
-image: /golpe-ia-tela-android/og.jpg
+image: /assets/og/golpe-ia-tela-android.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

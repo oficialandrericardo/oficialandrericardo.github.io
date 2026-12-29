@@ -9,7 +9,7 @@ categoria: Bitcoin e Futuro
 badge: FUTURO
 minutos: 5
 pergunta: Daqui a 1 ano, o que você quer que a IA faça sozinha no seu celular? 🤖
-image: /ia-celular-daqui-a-um-ano/og.jpg
+image: /assets/og/ia-celular-daqui-a-um-ano.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: CUIDADO
 minutos: 2
 pergunta: Você já insistiu com a IA até ela mudar a resposta? 😄
-image: /ia-saude-muda-de-ideia-estudo/og.jpg
+image: /assets/og/ia-saude-muda-de-ideia-estudo.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

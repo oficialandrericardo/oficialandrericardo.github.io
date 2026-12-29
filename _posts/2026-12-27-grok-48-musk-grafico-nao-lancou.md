@@ -9,7 +9,7 @@ categoria: Big Techs
 badge: GROK
 minutos: 4
 pergunta: Você troca de IA quando sai modelo novo ou espera a nota virar resultado no seu uso real? 🤖
-image: /grok-48-musk-grafico-nao-lancou/og.jpg
+image: /assets/og/grok-48-musk-grafico-nao-lancou.jpg
 relacionados:
 - href: ../empresas-elon-musk-mapa-completo/
   titulo: 'Todas as empresas de Elon Musk: o mapa sem confundir marca com empresa'

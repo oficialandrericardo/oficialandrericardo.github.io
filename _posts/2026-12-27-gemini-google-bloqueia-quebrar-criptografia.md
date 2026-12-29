@@ -9,7 +9,7 @@ categoria: Segurança
 badge: CADEADO
 minutos: 4
 pergunta: Você confia mais numa IA com trava contra quebrar cadeado digital ou acha que isso só atrapalha quem estuda segurança? 🔐
-image: /gemini-google-bloqueia-quebrar-criptografia/og.jpg
+image: /assets/og/gemini-google-bloqueia-quebrar-criptografia.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada
