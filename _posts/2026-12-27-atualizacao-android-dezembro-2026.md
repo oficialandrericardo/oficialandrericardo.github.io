@@ -9,7 +9,7 @@ categoria: Segurança
 badge: ATUALIZE
 minutos: 4
 pergunta: Seu Android está atualizado ou tem atualização esperando aí? 📱
-image: /atualizacao-android-dezembro-2026/og.jpg
+image: /assets/og/atualizacao-android-dezembro-2026.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

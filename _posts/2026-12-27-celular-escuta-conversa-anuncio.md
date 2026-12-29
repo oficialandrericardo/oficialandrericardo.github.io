@@ -9,7 +9,7 @@ categoria: Teorias Investigadas
 badge: ESCUTA
 minutos: 2
 pergunta: Você já falou de um produto e depois viu anúncio dele? Coincidência ou escuta? 👀
-image: /celular-escuta-conversa-anuncio/og.jpg
+image: /assets/og/celular-escuta-conversa-anuncio.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

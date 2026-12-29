@@ -9,7 +9,7 @@ categoria: Segurança
 badge: ATUALIZE
 minutos: 2
 pergunta: Seu celular atualiza sozinho ou você vive apertando “lembrar depois”? 😄
-image: /atualizacoes-celular-ia-falhas-2026/og.jpg
+image: /assets/og/atualizacoes-celular-ia-falhas-2026.jpg
 relacionados:
 - href: ../atualizacao-android-dezembro-2026/
   titulo: 'Atualização de dezembro do Android corrige 21 falhas: confira a data no seu celular'

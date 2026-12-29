@@ -9,7 +9,7 @@ categoria: Segurança
 badge: AV-TEST
 minutos: 5
 pergunta: Você usa só o Play Protect ou instalou outro antivírus no celular? 🛡️
-image: /antivirus-celular-ia-av-test/og.jpg
+image: /assets/og/antivirus-celular-ia-av-test.jpg
 relacionados:
 - href: ../celular-seguro-funcoes/
   titulo: 'Celular Seguro: as funções que protegem seu aparelho'
