@@ -2,7 +2,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:#e6e8eb;font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
 a{color:#22d3ee}a:hover{color:#67e8f9}a:visited{color:#7dd3fc}button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid #22d3ee;outline-offset:2px}
 .top{position:fixed;inset:0 0 auto;height:60px;background:#000;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:50}
-.foto-menu{width:44px;height:44px;border:0;background:none;padding:4px;border-radius:50%;flex:none}.foto-menu img{width:36px;height:36px;border-radius:50%;display:block;box-shadow:0 0 0 2px #ff4500}
+.foto-menu{width:44px;height:44px;border:0;background:none;padding:4px;border-radius:50%;flex:none}.foto-menu img{width:36px;height:36px;border-radius:50%;display:block;box-shadow:0 0 0 2px #22d3ee}
 .marca{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}.seguir{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid #333;border-radius:999px;color:#fff;text-decoration:none;font-weight:600}
 .painel{position:fixed;top:66px;left:10px;background:#0a0a0a;border:1px solid #2a2a2a;border-radius:16px;padding:8px;z-index:60;min-width:240px;max-height:calc(100dvh - 86px);overflow:auto}
 .painel a,.painel button{display:flex;align-items:center;min-height:44px;padding:0 12px;color:#fff;text-decoration:none;background:none;border:0;width:100%;text-align:left;border-radius:10px}
