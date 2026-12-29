@@ -1,6 +1,6 @@
 @font-face{font-family:"Oxanium Tech";src:url("oxanium-tech.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:#e6e8eb;font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
-a{color:#ffb000}button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+a{color:#22d3ee}a:hover{color:#67e8f9}a:visited{color:#7dd3fc}button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid #22d3ee;outline-offset:2px}
 .top{position:fixed;inset:0 0 auto;height:60px;background:#000;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:50}
 .foto-menu{width:44px;height:44px;border:0;background:none;padding:4px;border-radius:50%;flex:none}.foto-menu img{width:36px;height:36px;border-radius:50%;display:block;box-shadow:0 0 0 2px #ff4500}
 .marca{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}.seguir{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid #333;border-radius:999px;color:#fff;text-decoration:none;font-weight:600}
