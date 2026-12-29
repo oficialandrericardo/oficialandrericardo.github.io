@@ -3,7 +3,7 @@ layout: default
 title: "Notícias quentes e passo a passo útil no celular"
 description: "Passo a passo simples de celular, IA grátis e segurança, por Andre Ricardo. Leia sem cadastro."
 canonical_url: https://oficialandrericardo.github.io/
-image: /og-home.jpg
+image: /assets/og/home.jpg
 ---
 <p class="saudacao" id="saudacao"></p>
 <h1>Notícias quentes e passo a passo útil</h1>
