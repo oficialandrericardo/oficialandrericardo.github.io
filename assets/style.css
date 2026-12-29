@@ -1,5 +1,5 @@
 @font-face{font-family:"Oxanium Tech";src:url("oxanium-tech.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#000;color:#e6e8eb;font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;background:#000;color:#e6e8eb;font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
 a{color:#22d3ee}a:hover{color:#67e8f9}a:visited{color:#7dd3fc}button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid #22d3ee;outline-offset:2px}
 .top{position:fixed;inset:0 0 auto;height:60px;background:#000;border-bottom:1px solid #1f1f1f;display:flex;align-items:center;gap:10px;padding:0 14px;z-index:50}
 .foto-menu{width:44px;height:44px;border:0;background:none;padding:4px;border-radius:50%;flex:none}.foto-menu img{width:36px;height:36px;border-radius:50%;display:block;box-shadow:0 0 0 2px #22d3ee}
@@ -28,3 +28,5 @@ ol li,ul li{margin:.5em 0}img{max-width:100%;height:auto}
 /* Letras tech (Oxanium, OFL) só em títulos/marca/selos/botões; corpo segue fonte do sistema. */
 h1,h2,h3,.marca,.selo,.seguir,.botao,.compartilhar,.subir,.ler,.painel a,.painel button,.folha a,.folha button{font-family:"Oxanium Tech",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 h1,h2{letter-spacing:.01em}
+
+input,textarea,select{background:#000!important;color:#e6e8eb!important;caret-color:#22d3ee;border:1px solid #333}input::placeholder,textarea::placeholder{color:#9aa0a6}
