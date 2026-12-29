@@ -19,6 +19,8 @@ relacionados:
   titulo: 7 comandos da IA do WhatsApp que economizam seu tempo
 ---
 <p><b>Resposta direta:</b> a Meta anunciou em 21 de dezembro de 2026 que começou a colocar uma <b>camada extra de criptografia pós-quântica</b> nas conversas individuais do WhatsApp, no celular e na web. É automática: <b>você não precisa ativar nada</b> e não existe botão novo. A liberação é gradual e a cobertura mais ampla está prevista para o primeiro semestre de 2027.</p>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/whatsapp-criptografia-pos-quantica.jpg" alt="Linha do tempo da criptografia pós-quântica do WhatsApp: já havia criptografia de ponta a ponta, a Meta anunciou a camada extra em 21 de dezembro de 2026, a liberação começou nas conversas individuais e a cobertura mais ampla está prevista para o primeiro semestre de 2027." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+
 <h2>Explicando simples: que cadeado é esse?</h2>
 <p>Suas conversas já têm criptografia de ponta a ponta: só você e a outra pessoa leem. O medo novo é um ataque chamado “guardar hoje, decifrar depois”: alguém copia conversas cifradas agora e, daqui a anos, usa um computador quântico forte para abrir. A camada pós-quântica é um segundo cadeado, feito para resistir a esse computador do futuro, somado ao cadeado atual — por isso chamam de proteção <b>híbrida</b>: os dois juntos.</p>
 <ul>
