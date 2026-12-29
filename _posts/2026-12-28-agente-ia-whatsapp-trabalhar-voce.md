@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: AGENTE
 minutos: 5
 pergunta: Qual tarefa você deixaria a IA fazer por você no WhatsApp? 🤖
-image: /agente-ia-whatsapp-trabalhar-voce/og.jpg
+image: /assets/og/agente-ia-whatsapp-trabalhar-voce.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

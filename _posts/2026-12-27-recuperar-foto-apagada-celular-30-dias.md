@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: FOTO
 minutos: 4
 pergunta: Você já apagou uma foto importante sem querer e só percebeu depois? 😅
-image: /recuperar-foto-apagada-celular-30-dias/og.jpg
+image: /assets/og/recuperar-foto-apagada-celular-30-dias.jpg
 relacionados:
 - href: ../whatsapp-lotado-liberar-espaco-sem-perder-conversa/
   titulo: 'WhatsApp lotado: libere espaço sem perder conversa nem foto importante'

@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: WHATSAPP
 minutos: 10
 pergunta: Qual dessas 13 novidades você quer primeiro no seu WhatsApp? 😄
-image: /whatsapp-novidades-2026-passo-a-passo/og.jpg
+image: /assets/og/whatsapp-novidades-2026-passo-a-passo.jpg
 relacionados:
 - href: ../comandos-ia-whatsapp/
   titulo: 7 comandos da IA do WhatsApp que economizam seu tempo

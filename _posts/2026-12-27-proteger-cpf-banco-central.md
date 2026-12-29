@@ -9,7 +9,7 @@ categoria: Segurança
 badge: TRAVA
 minutos: 2
 pergunta: Você já conferiu se abriram conta no seu CPF sem você saber? 👀
-image: /proteger-cpf-banco-central/og.jpg
+image: /assets/og/proteger-cpf-banco-central.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada
