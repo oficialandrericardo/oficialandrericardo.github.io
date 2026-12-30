@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 comandos da IA do WhatsApp que economizam seu tempo
 ---
 <p><b>Resposta direta:</b> o boletim de segurança do Android de dezembro de 2026, publicado pelo Google em 7 de dezembro, corrige <b>21 falhas</b>: 3 críticas e 18 altas. Seu celular está coberto quando o <b>nível do patch de segurança</b> mostrar <b>2026-12-05</b> ou uma data depois disso. Abaixo você confere a data no seu aparelho, toque por toque, e instala só pelo caminho oficial.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/atualizacao-android-dezembro-2026-v2.svg" alt="Passo a passo para conferir o nível do patch de segurança do Android em Configurações, ler a data 2026-12-05 ou posterior e instalar a atualização oficial no Wi-Fi com o aparelho carregando." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/atualizacao-android-dezembro-2026-v3.svg" alt="Passo a passo para conferir o nível do patch de segurança do Android em Configurações, ler a data 2026-12-05 ou posterior e instalar a atualização oficial no Wi-Fi com o aparelho carregando." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>O que as 21 falhas são, em linguagem simples</h2>
 <ul>

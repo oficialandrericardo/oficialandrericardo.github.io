@@ -19,7 +19,7 @@ relacionados:
   titulo: 'Celular Seguro: funções para proteger suas contas'
 ---
 <p><b>Resposta direta:</b> você não precisa instalar nada nem entregar sua conta: a Meta AI já mora dentro do WhatsApp. O “agente trabalhando por você” é isto: pedidos bem montados, repetíveis, que resumem, organizam e preparam textos enquanto você só confere. Abaixo estão modelos prontos para copiar, por tarefa, só pelo caminho oficial.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/agente-ia-whatsapp-trabalhar-voce-v2.svg" alt="Mapa mental do agente de IA no WhatsApp: ajuda em resumo e organização, trabalho e venda, estudo e família e dia a dia, com pedidos bem montados e sem nunca entregar senha, código ou chave Pix." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/agente-ia-whatsapp-trabalhar-voce-v3.svg" alt="Mapa mental do agente de IA no WhatsApp: ajuda em resumo e organização, trabalho e venda, estudo e família e dia a dia, com pedidos bem montados e sem nunca entregar senha, código ou chave Pix." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Abra a Meta AI do jeito oficial</h2>
 <ol>
