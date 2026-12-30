@@ -19,7 +19,7 @@ relacionados:
   titulo: 'Celular Seguro: funções para proteger suas contas'
 ---
 <p><b>Resposta direta:</b> passe pelos 7 ajustes em ordem e marque só o que você <b>conferiu no aparelho</b>. Travou em algum item? Cada um tem o link “como fazer” para a matéria completa dele.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/checklist-7-ajustes-celular-virada.jpg" alt="Infográfico com o checklist dos 7 ajustes do celular: backup testado, espaço livre, trava e PIN do WhatsApp, limites do Pix, alerta de vaga no LinkedIn e pedido de IA salvo." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/checklist-7-ajustes-celular-virada-v2.svg" alt="Infográfico com o checklist dos 7 ajustes do celular: backup testado, espaço livre, trava e PIN do WhatsApp, limites do Pix, alerta de vaga no LinkedIn e pedido de IA salvo." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Marque com verdade</h2>
 <ol>
