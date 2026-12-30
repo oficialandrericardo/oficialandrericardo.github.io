@@ -9,7 +9,7 @@ categoria: WhatsApp
 badge: 7 SEGREDOS
 minutos: 6
 pergunta: Qual desses 7 você já usava e qual foi novidade para você? 💬
-image: /assets/og/whatsapp-7-segredos-que-brasileiro-nao-usa.jpg
+image: /assets/og/whatsapp-7-segredos-que-brasileiro-nao-usa.svg
 relacionados:
 - href: ../whatsapp-trava-confirmacao-duas-etapas/
   titulo: WhatsApp — trava de confirmação em duas etapas
@@ -19,7 +19,7 @@ relacionados:
   titulo: Bloquear ligação de telemarketing e spam grátis
 ---
 <p><b>Resposta direta:</b> o WhatsApp já tem, de graça e sem baixar aplicativo nenhum, sete recursos que resolvem dor de todo dia: <b>editar a mensagem que você mandou errado, trancar conversa com sua digital, silenciar chamada de número desconhecido, mandar foto sem perder qualidade, fixar a mensagem importante no topo, ouvir áudio acelerado e fazer a mensagem sumir sozinha</b>. Muita gente usa o WhatsApp o dia inteiro e nunca ligou nenhum deles. Abaixo está o passo a passo completo de cada um, para Android e iPhone.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/whatsapp-7-segredos-que-brasileiro-nao-usa.jpg" alt="Escada com 7 segredos do WhatsApp: editar mensagem em até 15 minutos, trancar conversa com senha ou biometria, silenciar chamada de desconhecido, enviar foto em HD, fixar mensagem no topo, ouvir áudio em 1,5x ou 2x e usar mensagem temporária que se apaga sozinha." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/whatsapp-7-segredos-que-brasileiro-nao-usa.svg" alt="Escada com 7 segredos do WhatsApp: editar mensagem em até 15 minutos, trancar conversa com senha ou biometria, silenciar chamada de desconhecido, enviar foto em HD, fixar mensagem no topo, ouvir áudio em 1,5x ou 2x e usar mensagem temporária que se apaga sozinha." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Antes de começar: atualize o WhatsApp</h2>
 <p>Estes recursos existem nas versões atuais do aplicativo. Se algum botão não aparecer no seu celular, o motivo quase sempre é versão antiga.</p>
