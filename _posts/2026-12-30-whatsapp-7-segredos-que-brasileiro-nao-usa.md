@@ -1,14 +1,14 @@
 ---
 layout: post
 title: '7 segredos do WhatsApp que brasileiro usa todo dia e não conhece'
-description: Você usa o WhatsApp o dia inteiro, mas talvez nunca ligou estes 7 recursos gratuitos: editar mensagem enviada, trancar conversa, silenciar chamada de desconhecido, foto em HD, fixar mensagem, acelerar áudio e mensagem temporária. Passo a passo completo, sem baixar nada.
+description: 'Você usa o WhatsApp o dia inteiro, mas talvez nunca ligou estes 7 recursos gratuitos: editar mensagem enviada, trancar conversa, silenciar chamada de desconhecido, foto em HD, fixar mensagem, acelerar áudio e mensagem temporária. Passo a passo completo, sem baixar nada.'
 date: 2026-12-30
 permalink: /whatsapp-7-segredos-que-brasileiro-nao-usa/
 canonical_url: https://oficialandrericardo.github.io/whatsapp-7-segredos-que-brasileiro-nao-usa/
 categoria: WhatsApp
 badge: 7 SEGREDOS
 minutos: 6
-pergunta: Qual desses 7 você já usava e qual foi novidade para você? 💬
+pergunta: 'Qual desses 7 você já usava e qual foi novidade para você? 💬'
 image: /assets/og/whatsapp-7-segredos-que-brasileiro-nao-usa.svg
 relacionados:
 - href: ../whatsapp-trava-confirmacao-duas-etapas/
