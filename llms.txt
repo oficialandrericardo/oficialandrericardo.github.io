@@ -1,0 +1,18 @@
+# oficialandrericardo
+
+> Passo a passo grátis pelo celular para brasileiros: economizar, ganhar tempo, evitar golpe e resolver sem pagar. Autor: Andre Ricardo. Conteúdo em português brasileiro, linguagem simples, matéria completa com o passo a passo na própria página.
+
+## Comece aqui
+- [Comece aqui](https://oficialandrericardo.github.io/comece-aqui/): por onde começar no site
+- [Ferramentas](https://oficialandrericardo.github.io/ferramentas/): checklist e teste de senha que roda só no aparelho
+- [Sobre](https://oficialandrericardo.github.io/sobre/): quem faz o site
+
+## Temas principais
+- Segurança no celular e golpes: Pix, WhatsApp, senhas e contas
+- Economizar e ganhar tempo com o celular
+- Inteligência artificial explicada em linguagem simples
+- Ajustes de Android e iPhone passo a passo
+
+## Observações
+- Todo o conteúdo é gratuito e completo na página; nada exige cadastro, senha ou pagamento.
+- Nunca pedimos senha, código ou cartão.
