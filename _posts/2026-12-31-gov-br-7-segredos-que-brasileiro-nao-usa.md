@@ -9,7 +9,7 @@ categoria: Passo a Passo
 badge: PASSO A PASSO
 minutos: 6
 pergunta: 'Você já assinou algum documento pelo gov.br ou nem sabia que dava? Conta aí 👇'
-image: /assets/og/gov-br-7-segredos-que-brasileiro-nao-usa-v5.svg
+image: /assets/og/gov-br-7-segredos-que-brasileiro-nao-usa-v6.svg
 relacionados:
 - href: ../pix-protegido-limite-noturno/
   titulo: Pix protegido — limite noturno e os ajustes que evitam prejuízo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Celular seguro — as funções que protegem você
 ---
 <p><b>Resposta direta:</b> a conta gov.br que você criou para um serviço só já resolve muita coisa de graça: <b>assinar documento com validade jurídica</b>, entrar no Meu INSS, na Carteira de Trabalho Digital e na Carteira Digital de Trânsito, e ainda se proteger com verificação em duas etapas. O segredo que trava quase todo mundo é o <b>nível da conta</b>: bronze é o básico, <b>prata e ouro</b> destravam os serviços bons — e subir de nível é grátis, pelo próprio aplicativo. Abaixo, os 7 recursos com o passo a passo completo, toque por toque.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/gov-br-7-segredos-que-brasileiro-nao-usa-v5.svg" alt="Arte dos 7 segredos do gov.br: assinar documento de graça, subir de nível para prata ou ouro, verificação em duas etapas e documentos no celular, com personagem robô e escudo." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/gov-br-7-segredos-que-brasileiro-nao-usa-v6.svg" alt="Arte dos 7 segredos do gov.br: assinar documento de graça, subir de nível para prata ou ouro, verificação em duas etapas e documentos no celular, com personagem robô e escudo." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>1. Assinar documento de graça, com validade</h2>
 <p>Contrato, declaração, procuração simples: quem tem conta <b>prata ou ouro</b> assina pelo portal oficial de assinatura, sem pagar cartório nem certificado. Segundo o gov.br, o documento assinado assim tem a mesma validade de um com assinatura física, nos termos do Decreto nº 10.543/2020. Conta bronze não assina — por isso o item 2 vem logo em seguida.</p>
