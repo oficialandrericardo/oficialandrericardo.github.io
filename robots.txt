@@ -13,3 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 Sitemap: https://oficialandrericardo.github.io/sitemap.xml
+Sitemap: https://oficialandrericardo.github.io/sitemap-images.xml
