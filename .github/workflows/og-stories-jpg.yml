@@ -1,0 +1,49 @@
+name: og-stories-jpg
+on:
+  push:
+    paths:
+      - '.github/workflows/og-stories-jpg.yml'
+      - 'assets/visuais/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: og-stories-jpg
+  cancel-in-progress: false
+jobs:
+  convert:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Converter artes stories para JPG de compartilhamento
+        run: |
+          pip install --quiet pillow
+          python3 - <<'EOF'
+          import base64, glob, io, os, re
+          from PIL import Image
+          os.makedirs('assets/og', exist_ok=True)
+          made = 0
+          for svg in sorted(glob.glob('assets/visuais/*-v*.svg')):
+              text = open(svg, encoding='utf-8', errors='ignore').read()
+              m = re.search(r'data:image/(?:webp|png|jpeg);base64,([A-Za-z0-9+/=\s]+)', text)
+              if not m:
+                  print('sem imagem embutida:', svg); continue
+              raw = base64.b64decode(re.sub(r'\s', '', m.group(1)))
+              img = Image.open(io.BytesIO(raw)).convert('RGB')
+              if img.size != (1088, 1920):
+                  img = img.resize((1088, 1920), Image.LANCZOS)
+              out = 'assets/og/' + os.path.basename(svg)[:-4] + '-stories.jpg'
+              img.save(out, 'JPEG', quality=82, optimize=True)
+              made += 1
+              print(out, img.size, os.path.getsize(out))
+          print('total', made)
+          EOF
+      - name: Publicar JPGs gerados
+        run: |
+          git config user.name 'oficialandrericardo'
+          git config user.email 'oficialandrericardo@users.noreply.github.com'
+          git add assets/og
+          if git diff --cached --quiet; then echo 'nada novo'; exit 0; fi
+          git commit -m 'Capa de compartilhar JPG tamanho stories [skip ci]'
+          git push
