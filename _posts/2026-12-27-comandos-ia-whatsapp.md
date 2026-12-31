@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: AGENTE
 minutos: 2
 pergunta: 'Qual comando você testaria primeiro: resumir, organizar ou revisar? 😄'
-image: /assets/og/comandos-ia-whatsapp.jpg
+image: /assets/og/comandos-ia-whatsapp-v5.svg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

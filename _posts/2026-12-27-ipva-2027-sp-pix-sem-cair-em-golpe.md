@@ -9,7 +9,7 @@ categoria: Segurança
 badge: IPVA
 minutos: 4
 pergunta: Você já recebeu link ou boleto de IPVA pelo WhatsApp? 👀
-image: /assets/og/ipva-2027-sp-pix-sem-cair-em-golpe.jpg
+image: /assets/og/ipva-2027-sp-pix-sem-cair-em-golpe-v5.svg
 relacionados:
 - href: ../proteger-cpf-banco-central/
   titulo: Proteja seu CPF no Banco Central em 2 conferências grátis

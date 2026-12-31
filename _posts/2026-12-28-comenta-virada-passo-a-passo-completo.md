@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: VIRADA
 minutos: 3
 pergunta: Quantos dos 7 ajustes você já fez? Conta aí 😄
-image: /assets/og/comenta-virada-passo-a-passo-completo.jpg
+image: /assets/og/comenta-virada-passo-a-passo-completo-v5.svg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

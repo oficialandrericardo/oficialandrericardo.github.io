@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: EMPREGO
 minutos: 2
 pergunta: Você recebe alerta de vaga todo dia ou procura na mão? 😄
-image: /assets/og/linkedin-ia-alerta-vaga-todo-dia.jpg
+image: /assets/og/linkedin-ia-alerta-vaga-todo-dia-v5.svg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: CHECKLIST
 minutos: 2
 pergunta: Quantos dos 7 ajustes você já fez no celular? 👊
-image: /assets/og/checklist-7-ajustes-celular-virada.jpg
+image: /assets/og/checklist-7-ajustes-celular-virada-v5.svg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

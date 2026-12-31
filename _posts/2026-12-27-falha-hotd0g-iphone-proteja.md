@@ -9,7 +9,7 @@ categoria: Segurança
 badge: HOTD0G
 minutos: 4
 pergunta: Você instala aplicativo fora da App Store ou só da loja oficial? 👀
-image: /assets/og/falha-hotd0g-iphone-proteja.jpg
+image: /assets/og/falha-hotd0g-iphone-proteja-v5.svg
 relacionados:
 - href: ../falha-airdrop-iphone-atualize/
   titulo: 'Falha no AirDrop abria PDF sem você tocar: atualize o iPhone hoje'

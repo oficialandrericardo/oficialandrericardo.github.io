@@ -9,7 +9,7 @@ categoria: Celular
 badge: TEORIA
 minutos: 6
 pergunta: Você dorme com o celular na tomada ou tira antes de deitar? 🔋
-image: /assets/og/carregar-celular-noite-toda-estraga-bateria.jpg
+image: /assets/og/carregar-celular-noite-toda-estraga-bateria-v5.svg
 relacionados:
 - href: ../celular-esquentando-calor-bateria-ajustes/
   titulo: 'Celular esquentando no calor: ajustes para a bateria'

@@ -9,7 +9,7 @@ categoria: Segurança
 badge: SEGURO
 minutos: 2
 pergunta: Se seu celular sumisse hoje, você saberia bloquear rápido? 📱
-image: /assets/og/celular-seguro-funcoes.jpg
+image: /assets/og/celular-seguro-funcoes-v5.svg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

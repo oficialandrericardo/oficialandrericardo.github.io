@@ -9,7 +9,7 @@ categoria: Segurança
 badge: VPN FALSA
 minutos: 5
 pergunta: Você já baixou algum aplicativo fora da loja oficial do celular? Qual foi? 🛡️
-image: /assets/og/vpn-falsa-android-apk-como-conferir-remover.jpg
+image: /assets/og/vpn-falsa-android-apk-como-conferir-remover-v5.svg
 relacionados:
 - href: ../android-apk-desenvolvedor-nao-verificado-espera-24-horas/
   titulo: Android e APK de desenvolvedor não verificado

@@ -9,7 +9,7 @@ categoria: Segurança
 badge: QUÂNTICO
 minutos: 3
 pergunta: Você já ligou a verificação em duas etapas do WhatsApp ou ainda está adiando? 😄
-image: /assets/og/whatsapp-criptografia-pos-quantica.jpg
+image: /assets/og/whatsapp-criptografia-pos-quantica-v5.svg
 relacionados:
 - href: ../atualizacao-android-dezembro-2026/
   titulo: 'Atualização de dezembro do Android corrige 21 falhas: confira a data no seu celular'

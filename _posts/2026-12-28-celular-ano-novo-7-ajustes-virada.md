@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: VIRADA
 minutos: 2
 pergunta: Qual ajuste você faz primeiro no celular para começar o ano leve? 😄
-image: /assets/og/celular-ano-novo-7-ajustes-virada.jpg
+image: /assets/og/celular-ano-novo-7-ajustes-virada-v5.svg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

@@ -9,7 +9,7 @@ categoria: Segurança
 badge: TELA
 minutos: 3
 pergunta: Você já chamou o Gemini com banco ou WhatsApp aberto na tela? 👀
-image: /assets/og/gemini-le-tela-privada-android.jpg
+image: /assets/og/gemini-le-tela-privada-android-v5.svg
 relacionados:
 - href: ../celular-escuta-conversa-anuncio/
   titulo: O celular escuta sua conversa para mostrar anúncio?

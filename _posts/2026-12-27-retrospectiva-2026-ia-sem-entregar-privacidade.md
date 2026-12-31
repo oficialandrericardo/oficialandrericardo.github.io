@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: '2026'
 minutos: 4
 pergunta: Sua retrospectiva de 2026 seria orgulho, comédia ou processo judicial contra você mesmo? 😄
-image: /assets/og/retrospectiva-2026-ia-sem-entregar-privacidade.jpg
+image: /assets/og/retrospectiva-2026-ia-sem-entregar-privacidade-v5.svg
 relacionados:
 - href: ../comandos-ia-whatsapp/
   titulo: 7 comandos da IA do WhatsApp que economizam seu tempo

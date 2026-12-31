@@ -9,7 +9,7 @@ categoria: Segurança
 badge: SEGURANÇA
 minutos: 4
 pergunta: Alguém já pediu para você instalar um aplicativo fora da loja oficial? O que você fez? 🛡️
-image: /assets/og/android-apk-desenvolvedor-nao-verificado-espera-24-horas.jpg
+image: /assets/og/android-apk-desenvolvedor-nao-verificado-espera-24-horas-v5.svg
 relacionados:
 - href: ../golpe-video-falso-facestealer-ia/
   titulo: Vídeo falso com IA — não instale nada a pedido de estranho

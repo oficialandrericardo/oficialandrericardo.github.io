@@ -9,7 +9,7 @@ categoria: WhatsApp
 badge: 7 SEGREDOS
 minutos: 6
 pergunta: 'Qual desses 7 você já usava e qual foi novidade para você? 💬'
-image: /assets/og/whatsapp-7-segredos-que-brasileiro-nao-usa.svg
+image: /assets/og/whatsapp-7-segredos-que-brasileiro-nao-usa-v5.svg
 relacionados:
 - href: ../whatsapp-trava-confirmacao-duas-etapas/
   titulo: WhatsApp — trava de confirmação em duas etapas

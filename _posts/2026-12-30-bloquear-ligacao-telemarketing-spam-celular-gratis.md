@@ -9,7 +9,7 @@ categoria: Celular
 badge: SEM SPAM
 minutos: 5
 pergunta: Quantas ligações de telemarketing ou spam você recebe por dia? Qual camada você vai ligar primeiro? 📵
-image: /assets/og/bloquear-ligacao-telemarketing-spam-celular-gratis.jpg
+image: /assets/og/bloquear-ligacao-telemarketing-spam-celular-gratis-v5.svg
 relacionados:
 - href: ../celular-seguro-funcoes/
   titulo: Celular seguro — funções para ligar hoje

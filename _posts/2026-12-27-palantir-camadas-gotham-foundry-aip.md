@@ -9,7 +9,7 @@ categoria: Teorias Investigadas
 badge: PALANTIR
 minutos: 5
 pergunta: Você acha que seus dados espalhados contam mais de você do que você imagina? 👀
-image: /assets/og/palantir-camadas-gotham-foundry-aip.jpg
+image: /assets/og/palantir-camadas-gotham-foundry-aip-v5.svg
 relacionados:
 - href: ../empresas-elon-musk-mapa-completo/
   titulo: 'Todas as empresas de Elon Musk: o mapa sem confundir marca com empresa'

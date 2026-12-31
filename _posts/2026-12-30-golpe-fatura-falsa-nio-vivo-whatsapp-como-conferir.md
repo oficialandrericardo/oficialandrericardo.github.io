@@ -9,7 +9,7 @@ categoria: Segurança
 badge: ALERTA DE GOLPE
 minutos: 4
 pergunta: Já chegou cobrança de operadora no seu WhatsApp ameaçando cortar tudo? Conta aí 👇
-image: /assets/og/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir.jpg
+image: /assets/og/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir-v5.svg
 relacionados:
 - href: ../falso-pix-mei-5-mil-golpe-nao-pague-taxa/
   titulo: Falso Pix MEI de até R$ 5 mil — não pague taxa
@@ -19,7 +19,7 @@ relacionados:
   titulo: Trava do WhatsApp e confirmação em duas etapas
 ---
 <p><b>Resposta direta:</b> se chegou mensagem da <b>Nio</b> no WhatsApp ou da <b>Vivo</b> por SMS ameaçando cortar seu serviço hoje, <b>não toque no botão nem no link e não pague</b>. Feche a mensagem, abra o aplicativo da operadora pelo ícone que já está no seu celular e confira a fatura lá dentro. Desde a madrugada de 29/12/2026, clientes da Nio relatam cobrança falsa com ameaça de corte e CPF negativado, levando para site de pagamento que não é da empresa — e houve relato de perda de dinheiro. A Nio orientou desconsiderar a mensagem suspeita, não acessar os links, não pagar e não compartilhar dados.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir.jpg" alt="Infográfico em cinco etapas sobre a fatura falsa da Nio e da Vivo: não tocar no link da mensagem, abrir o aplicativo da operadora pelo ícone, comparar valor e vencimento da fatura, ligar para a central se o aplicativo falhar e contestar o Pix no banco se já pagou." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir-v5.svg" alt="Infográfico em cinco etapas sobre a fatura falsa da Nio e da Vivo: não tocar no link da mensagem, abrir o aplicativo da operadora pelo ícone, comparar valor e vencimento da fatura, ligar para a central se o aplicativo falhar e contestar o Pix no banco se já pagou." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>O que aconteceu</h2>
 <p>Segundo apuração do Tecnoblog publicada em 29/12/2026 e atualizada em 30/12/2026, clientes da Nio — sucessora da Oi na banda larga — receberam na madrugada de terça-feira uma mensagem dizendo que o plano de internet seria cortado naquele dia e o CPF negativado. O botão de regularizar levava a uma página falsa de pagamento, em endereço criado na noite de 28/12/2026, poucas horas antes dos relatos. Uma consumidora relatou ter perdido R$ 99,90. O detalhe que assusta: clientes dizem que o aviso apareceu na conversa do número que a própria Nio divulga como WhatsApp oficial, com selo de verificado.</p>

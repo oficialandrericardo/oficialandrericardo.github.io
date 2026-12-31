@@ -9,7 +9,7 @@ categoria: Segurança
 badge: ANDROID 12+
 minutos: 4
 pergunta: Você sabe qual é a versão do Android do seu celular hoje? Conta aí 👇
-image: /assets/og/android-protecao-pos-quantica-janeiro-2027-como-conferir.jpg
+image: /assets/og/android-protecao-pos-quantica-janeiro-2027-como-conferir-v5.svg
 relacionados:
 - href: ../vpn-falsa-android-apk-como-conferir-remover/
   titulo: VPN falsa no Android — confira e apague o APK suspeito
