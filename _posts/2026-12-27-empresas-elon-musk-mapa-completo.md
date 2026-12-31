@@ -9,7 +9,7 @@ categoria: Big Techs
 badge: ELON MUSK
 minutos: 5
 pergunta: 'Qual empresa do Elon você acha que mais muda sua vida: Tesla, SpaceX/Starlink ou X? 🚀'
-image: /assets/og/empresas-elon-musk-mapa-completo-v5.svg
+image: /assets/og/empresas-elon-musk-mapa-completo-v5-stories.jpg
 relacionados:
 - href: ../palantir-camadas-gotham-foundry-aip/
   titulo: 'Palantir: as camadas da empresa que cruza dados para governos e gigantes'

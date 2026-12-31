@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: BACKUP
 minutos: 2
 pergunta: Suas fotos da família já estão salvas fora do celular? 📷
-image: /assets/og/foto-familia-backup-ligado-v5.svg
+image: /assets/og/foto-familia-backup-ligado-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

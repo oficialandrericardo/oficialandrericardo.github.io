@@ -9,7 +9,7 @@ categoria: IA e Agentes
 badge: AGENTE SEGURO
 minutos: 5
 pergunta: Você deixaria uma IA tocar na tela do seu celular por você, ou prefere confirmar cada passo? 👀
-image: /assets/og/agente-ia-celular-risco-codigo-banco-v5.svg
+image: /assets/og/agente-ia-celular-risco-codigo-banco-v5-stories.jpg
 relacionados:
 - href: ../gemini-le-tela-privada-android/
   titulo: 'Gemini leu 5 de 9 telas privadas no Android: desligue a leitura de tela'

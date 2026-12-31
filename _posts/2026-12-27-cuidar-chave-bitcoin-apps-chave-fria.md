@@ -9,7 +9,7 @@ categoria: Bitcoin e Futuro
 badge: CHAVE
 minutos: 14
 pergunta: Você já separou o Bitcoin de gastar do Bitcoin de guardar? 🔑
-image: /assets/og/cuidar-chave-bitcoin-apps-chave-fria-v5.svg
+image: /assets/og/cuidar-chave-bitcoin-apps-chave-fria-v5-stories.jpg
 relacionados:
 - href: ../antivirus-celular-ia-av-test/
   titulo: 'Antivírus de celular com IA: o que o AV-TEST achou'

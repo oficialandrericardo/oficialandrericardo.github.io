@@ -9,7 +9,7 @@ categoria: Segurança
 badge: NOTÍCIA
 minutos: 4
 pergunta: Você já conferiu os aparelhos conectados na sua conta Google este ano? Achou algum que não reconhece? 🔐
-image: /assets/og/google-confirma-invasao-gemini-codigo-copiado-natal-v5.svg
+image: /assets/og/google-confirma-invasao-gemini-codigo-copiado-natal-v5-stories.jpg
 relacionados:
 - href: ../o-que-google-sabe-de-voce/
   titulo: O que o Google sabe de você — e como conferir

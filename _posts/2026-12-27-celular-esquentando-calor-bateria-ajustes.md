@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: CALOR
 minutos: 3
 pergunta: Seu celular esquenta mais carregando, no sol ou vendo vídeo? 🌡️
-image: /assets/og/celular-esquentando-calor-bateria-ajustes-v5.svg
+image: /assets/og/celular-esquentando-calor-bateria-ajustes-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-lotado-liberar-espaco-sem-perder-conversa/
   titulo: 'WhatsApp lotado: libere espaço sem perder conversa nem foto importante'

@@ -9,7 +9,7 @@ categoria: Segurança
 badge: VÍDEO FALSO
 minutos: 4
 pergunta: Se um conhecido chamar para reunião de vídeo do nada, você entra ou confirma antes por outro caminho? 👀
-image: /assets/og/golpe-video-falso-facestealer-ia-v5.svg
+image: /assets/og/golpe-video-falso-facestealer-ia-v5-stories.jpg
 relacionados:
 - href: ../golpe-ia-tela-android/
   titulo: 'Golpe novo usa IA para tocar na tela do Android: o cuidado que protege você'

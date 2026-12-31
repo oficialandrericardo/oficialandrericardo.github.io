@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: MEM\u00d3RIA
 minutos: 2
 pergunta: Seu celular vive pedindo espaço ou você já apagou as duplicadas? 😄
-image: /assets/og/foto-duplicada-memoria-cheia-liberar-v5.svg
+image: /assets/og/foto-duplicada-memoria-cheia-liberar-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

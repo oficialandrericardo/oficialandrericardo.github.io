@@ -9,7 +9,7 @@ categoria: WhatsApp
 badge: ANO NOVO
 minutos: 3
 pergunta: Você já testou a animação de Ano Novo no seu WhatsApp ou ainda não apareceu aí? 🎉
-image: /assets/og/whatsapp-animacao-ano-novo-2027-globo-confetes-como-ativar-v5.svg
+image: /assets/og/whatsapp-animacao-ano-novo-2027-globo-confetes-como-ativar-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: WhatsApp novidades passo a passo para usar hoje

@@ -9,7 +9,7 @@ categoria: Segurança
 badge: PIX MEI
 minutos: 5
 pergunta: Você já recebeu promessa de dinheiro fácil para o seu CNPJ? 👀
-image: /assets/og/falso-pix-mei-5-mil-golpe-nao-pague-taxa-v5.svg
+image: /assets/og/falso-pix-mei-5-mil-golpe-nao-pague-taxa-v5-stories.jpg
 relacionados:
 - href: ../pix-protegido-limite-noturno/
   titulo: 'Pix protegido: confira limite e limite noturno'

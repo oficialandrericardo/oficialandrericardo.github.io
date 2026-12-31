@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: MEMÓRIA
 minutos: 3
 pergunta: 'Qual grupo mais lota seu celular: família, trabalho ou corrente de bom dia? 😄'
-image: /assets/og/whatsapp-lotado-liberar-espaco-sem-perder-conversa-v5.svg
+image: /assets/og/whatsapp-lotado-liberar-espaco-sem-perder-conversa-v5-stories.jpg
 relacionados:
 - href: ../comandos-ia-whatsapp/
   titulo: 7 comandos da IA do WhatsApp que economizam seu tempo

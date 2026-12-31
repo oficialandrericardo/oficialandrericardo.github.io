@@ -9,7 +9,7 @@ categoria: Segurança
 badge: AIRDROP
 minutos: 3
 pergunta: Seu AirDrop fica ligado o tempo todo ou você só liga quando vai receber arquivo? 👀
-image: /assets/og/falha-airdrop-iphone-atualize-v5.svg
+image: /assets/og/falha-airdrop-iphone-atualize-v5-stories.jpg
 relacionados:
 - href: ../gemini-le-tela-privada-android/
   titulo: 'Gemini leu 5 de 9 telas privadas no Android: desligue a leitura de tela'

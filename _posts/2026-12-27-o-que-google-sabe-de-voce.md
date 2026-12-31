@@ -9,7 +9,7 @@ categoria: Big Techs
 badge: GOOGLE
 minutos: 2
 pergunta: Você já conferiu o que o Google guardou de você ou prefere nem olhar? 😄
-image: /assets/og/o-que-google-sabe-de-voce-v5.svg
+image: /assets/og/o-que-google-sabe-de-voce-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-criptografia-pos-quantica/
   titulo: WhatsApp ganhou cadeado novo contra computador quântico — você não precisa ativar nada

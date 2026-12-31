@@ -9,7 +9,7 @@ categoria: Útil no Celular
 badge: SEGREDO
 minutos: 12
 pergunta: Seu perfil diz o cargo que você procura ou só o emprego que você já teve? 👀
-image: /assets/og/emprego-linkedin-gupy-passo-a-passo-v5.svg
+image: /assets/og/emprego-linkedin-gupy-passo-a-passo-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-novidades-2026-passo-a-passo/
   titulo: 'WhatsApp novo: novidades e passo a passo'

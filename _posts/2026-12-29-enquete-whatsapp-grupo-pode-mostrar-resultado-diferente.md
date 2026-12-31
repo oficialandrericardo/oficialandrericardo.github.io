@@ -9,7 +9,7 @@ categoria: Segurança
 badge: SEGURANÇA
 minutos: 4
 pergunta: Você já decidiu dinheiro ou trabalho por enquete de grupo? Como confirmou o resultado? 🗳️
-image: /assets/og/enquete-whatsapp-grupo-pode-mostrar-resultado-diferente-v5.svg
+image: /assets/og/enquete-whatsapp-grupo-pode-mostrar-resultado-diferente-v5-stories.jpg
 relacionados:
 - href: ../whatsapp-trava-confirmacao-duas-etapas/
   titulo: WhatsApp — ligue a confirmação em duas etapas

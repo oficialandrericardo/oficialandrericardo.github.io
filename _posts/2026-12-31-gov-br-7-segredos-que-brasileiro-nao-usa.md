@@ -9,7 +9,7 @@ categoria: Passo a Passo
 badge: PASSO A PASSO
 minutos: 6
 pergunta: 'Você já assinou algum documento pelo gov.br ou nem sabia que dava? Conta aí 👇'
-image: /assets/og/gov-br-7-segredos-que-brasileiro-nao-usa-v6.svg
+image: /assets/og/gov-br-7-segredos-que-brasileiro-nao-usa-v6-stories.jpg
 relacionados:
 - href: ../pix-protegido-limite-noturno/
   titulo: Pix protegido — limite noturno e os ajustes que evitam prejuízo

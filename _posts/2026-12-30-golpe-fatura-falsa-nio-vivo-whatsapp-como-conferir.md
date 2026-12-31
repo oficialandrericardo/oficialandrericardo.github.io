@@ -9,7 +9,7 @@ categoria: Segurança
 badge: ALERTA DE GOLPE
 minutos: 4
 pergunta: Já chegou cobrança de operadora no seu WhatsApp ameaçando cortar tudo? Conta aí 👇
-image: /assets/og/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir-v5.svg
+image: /assets/og/golpe-fatura-falsa-nio-vivo-whatsapp-como-conferir-v5-stories.jpg
 relacionados:
 - href: ../falso-pix-mei-5-mil-golpe-nao-pague-taxa/
   titulo: Falso Pix MEI de até R$ 5 mil — não pague taxa

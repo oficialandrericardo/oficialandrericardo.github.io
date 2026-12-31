@@ -9,7 +9,7 @@ categoria: Teorias Investigadas
 badge: TEORIA INVESTIGADA
 minutos: 6
 pergunta: 'Já aconteceu com você: falou de uma coisa e o anúncio apareceu logo depois? Conta aí 👇'
-image: /assets/og/celular-ouvindo-conversas-anuncio-verdade-v5.svg
+image: /assets/og/celular-ouvindo-conversas-anuncio-verdade-v5-stories.jpg
 relacionados:
 - href: ../carregar-celular-noite-toda-estraga-bateria/
   titulo: Carregar o celular a noite toda estraga a bateria?
