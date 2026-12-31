@@ -19,7 +19,7 @@ relacionados:
   titulo: 'Antivírus de celular com IA: o que o AV-TEST achou'
 ---
 <p><b>Resposta direta:</b> não instale aplicativo milagroso e não pague ninguém. Foto ou vídeo apagado costuma ficar <b>30 dias</b> esperando: no Android, na <b>Lixeira do Google Fotos</b>; no iPhone, no álbum <b>Apagados</b>. Achou lá dentro? Toque em <b>Restaurar</b> ou <b>Recuperar</b> e pronto. Passou do prazo ou esvaziou a lixeira, a exclusão vira permanente.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/recuperar-foto-apagada-celular-30-dias-v3.svg" alt="Infográfico para recuperar foto apagada em até 30 dias: no Android pela Lixeira do Google Fotos tocando em Restaurar e no iPhone pelo álbum Apagados tocando em Recuperar; depois do prazo a exclusão é permanente." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/recuperar-foto-apagada-celular-30-dias-v4.svg" alt="Infográfico para recuperar foto apagada em até 30 dias: no Android pela Lixeira do Google Fotos tocando em Restaurar e no iPhone pelo álbum Apagados tocando em Recuperar; depois do prazo a exclusão é permanente." width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual da matéria — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Android: recupere pelo Google Fotos</h2>
 <ol>
