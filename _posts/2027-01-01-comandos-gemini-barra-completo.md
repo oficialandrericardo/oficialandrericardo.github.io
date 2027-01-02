@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 11
 pergunta: 'Qual comando com barra você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-gemini-barra-completo-v5-stories.jpg
+image: /assets/og/comandos-gemini-barra-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-gemini-completo-passo-a-passo/
   titulo: Curso de Gemini completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos do GPT e do Codex completo
 ---
 <p><b>Resposta direta e honesta:</b> os comandos com barra <b>/</b> do Gemini moram no <b>Gemini CLI</b>, a versão para programar e trabalhar em projetos no terminal do computador. No Gemini comum do celular, o controle é por Gems, ferramentas e botões — isso está no <a href="../curso-gemini-completo-passo-a-passo/">curso de Gemini completo</a>. Aqui você aprende a barra de verdade, mais o <b>@</b> de arquivo e o <b>!</b> de comando do sistema.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-gemini-barra-completo-v5.svg" alt="Arte Comandos Gemini Completo: /help, /compress, /memory, /model e @arquivo explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-gemini-barra-completo-v6.svg" alt="Arte Comandos Gemini Completo: /help, /compress, /memory, /model e @arquivo explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Antes de tudo: os três símbolos</h2>
 <ul>

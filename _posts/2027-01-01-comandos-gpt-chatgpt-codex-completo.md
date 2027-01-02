@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 11
 pergunta: 'Você já tentou digitar / no ChatGPT achando que era comando secreto? Conta aí 👇'
-image: /assets/og/comandos-gpt-chatgpt-codex-completo-v5-stories.jpg
+image: /assets/og/comandos-gpt-chatgpt-codex-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-chatgpt-completo-passo-a-passo/
   titulo: Curso de ChatGPT completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos do Gemini com barra / completo
 ---
 <p><b>Resposta direta e honesta:</b> no ChatGPT comum, do celular e do navegador, <b>não existe lista de comandos com barra /</b> como muita gente promete em vídeo. O controle ali é por <b>@</b>, GPTs, memória, instruções e botões da tela. A barra <b>/</b> de verdade da OpenAI mora no <b>Codex</b>, o agente para programar e trabalhar em projetos no computador. Aqui você aprende os dois, sem inventar comando que não existe.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-gpt-chatgpt-codex-completo-v5.svg" alt="Arte Comandos do GPT Completo: /model, /plan, /review, /compact e @arquivo explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-gpt-chatgpt-codex-completo-v6.svg" alt="Arte Comandos do GPT Completo: /model, /plan, /review, /compact e @arquivo explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Parte 1 — Comandos reais do ChatGPT no celular e no navegador</h2>
 <ul>

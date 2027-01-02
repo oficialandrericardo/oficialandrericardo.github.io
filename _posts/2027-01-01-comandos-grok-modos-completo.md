@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 10
 pergunta: 'Qual modo do Grok você mais usa: DeepSearch, Think ou Imagine? Conta aí 👇'
-image: /assets/og/comandos-grok-modos-completo-v5-stories.jpg
+image: /assets/og/comandos-grok-modos-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-grok-completo-passo-a-passo/
   titulo: Curso de Grok completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos secretos do Claude com barra /
 ---
 <p><b>Resposta direta e honesta:</b> no Grok do celular, do navegador e do X, <b>não existe lista de comandos com barra /</b>. Quem promete “/comando secreto do Grok” está inventando. O controle real do Grok é por <b>modos e botões</b>: DeepSearch, Think, modos avançados de raciocínio, Imagine, voz e câmera — mais os prompts certos para cada um. Aqui está o mapa completo, sem inventar nada.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-grok-modos-completo-v5.svg" alt="Arte Comandos do Grok Completo: DeepSearch, Think, Expert, Imagine e Voz explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-grok-modos-completo-v6.svg" alt="Arte Comandos do Grok Completo: DeepSearch, Think, Expert, Imagine e Voz explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Antes de tudo: onde cada controle mora</h2>
 <ol>

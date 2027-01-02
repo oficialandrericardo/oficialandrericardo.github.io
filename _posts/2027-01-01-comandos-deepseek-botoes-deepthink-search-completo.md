@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 10
 pergunta: 'Você usa DeepThink e Search juntos ou separados? Conta aí 👇'
-image: /assets/og/comandos-deepseek-botoes-deepthink-search-completo-v5-stories.jpg
+image: /assets/og/comandos-deepseek-botoes-deepthink-search-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-deepseek-completo-passo-a-passo/
   titulo: Curso de DeepSeek completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos do Muse (Meta AI) com barra /
 ---
 <p><b>Resposta direta e honesta:</b> o chat do <b>DeepSeek</b> <b>não tem comandos com barra /</b> como o Claude Code ou o Qwen Code. Quem promete “comando secreto com barra no DeepSeek” está inventando. Os comandos reais do DeepSeek são dois botões poderosos na caixa de mensagem — <b>DeepThink</b> e <b>Search</b> — mais o anexo de arquivos e o jeito certo de escrever o pedido. É isso que você aprende aqui, completo e sem enrolação.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-deepseek-botoes-deepthink-search-completo-v5.svg" alt="Arte Comandos do DeepSeek sem barra: DeepThink para pensar fundo, Search para buscar na web, os dois juntos e arquivo com pergunta." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o guia completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-deepseek-botoes-deepthink-search-completo-v6.svg" alt="Arte Comandos do DeepSeek sem barra: DeepThink para pensar fundo, Search para buscar na web, os dois juntos e arquivo com pergunta." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o guia completo está no texto.</figcaption></figure>
 
 <h2>Comando 1 — DeepThink: o botão de pensar fundo</h2>
 <ul>

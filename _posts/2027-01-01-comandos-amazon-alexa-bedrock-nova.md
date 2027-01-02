@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Qual comando de voz você mais usa em casa? Conta aí 👇'
-image: /assets/og/comandos-amazon-alexa-bedrock-nova-v5-stories.jpg
+image: /assets/og/comandos-amazon-alexa-bedrock-nova-v6-stories.jpg
 relacionados:
 - href: ../curso-amazon-alexa-plus-bedrock-nova-completo/
   titulo: Curso de Amazon Alexa+, Bedrock e Nova
@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 segredos do WhatsApp
 ---
 <p><b>Resposta direta:</b> comando da Amazon se divide em dois mundos. Em casa, você fala com a Alexa e a Alexa+. No trabalho de programador, você chama os modelos Nova pelo Amazon Bedrock, com comando de terminal da AWS. Aqui estão os dois, reais e separados.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-amazon-alexa-bedrock-nova-v5.svg" alt="Arte Comandos da Amazon: Alexa e Alexa+ por voz, Bedrock e Nova para programador" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-amazon-alexa-bedrock-nova-v6.svg" alt="Arte Comandos da Amazon: Alexa e Alexa+ por voz, Bedrock e Nova para programador" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Parte 1 — Comandos de voz da Alexa</h2>
 <p>Diga a palavra de ativação e o pedido, em português simples:</p>
