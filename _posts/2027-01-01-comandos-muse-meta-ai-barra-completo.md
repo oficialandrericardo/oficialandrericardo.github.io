@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 11
 pergunta: 'Qual comando com barra você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-muse-meta-ai-barra-completo-v5-stories.jpg
+image: /assets/og/comandos-muse-meta-ai-barra-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-muse-meta-ai-completo-passo-a-passo/
   titulo: Curso de Muse (Meta AI) completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos secretos do Claude com barra /
 ---
 <p><b>Resposta direta:</b> sim, o <b>Muse da Meta</b> tem comandos com barra <b>/</b> de verdade. No aplicativo, ao digitar <b>/</b> na caixa de mensagem aparece a lista de comandos da sua sessão. E na versão para programar, o <b>Muse Code</b>, a barra é o painel de controle completo: sessões, contexto, metas, tarefas em segundo plano e muito mais. Aqui está a lista real, separada por onde cada comando funciona — sem inventar atalho que não existe.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-muse-meta-ai-barra-completo-v5.svg" alt="Arte Comandos Secretos do Muse: /help, /status, /compact, /clear, /goal, /loop, /plan e /resume explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-muse-meta-ai-barra-completo-v6.svg" alt="Arte Comandos Secretos do Muse: /help, /status, /compact, /clear, /goal, /loop, /plan e /resume explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Antes de tudo: onde a barra funciona</h2>
 <ol>

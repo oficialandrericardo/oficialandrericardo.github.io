@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS PRONTOS
 minutos: 10
 pergunta: 'Qual comando você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-minimax-completo-copiar-colar-v5-stories.jpg
+image: /assets/og/comandos-minimax-completo-copiar-colar-v6-stories.jpg
 relacionados:
 - href: ../curso-minimax-completo-passo-a-passo/
   titulo: Curso de MiniMax completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos do GLM prontos para copiar e colar
 ---
 <p><b>Resposta direta:</b> no MiniMax, o que manda é o pedido bem escrito — não existe comando secreto de barra que você precise decorar. Aqui estão os comandos prontos para copiar e colar no <b>MiniMax Agent</b> e no <b>Hailuo</b>, trocando só o que está entre colchetes.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-minimax-completo-copiar-colar-v5.svg" alt="Arte Comandos MiniMax Completos: pedidos prontos para o agente e para o vídeo." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-minimax-completo-copiar-colar-v6.svg" alt="Arte Comandos MiniMax Completos: pedidos prontos para o agente e para o vídeo." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 <h2>Como usar em 3 passos</h2>
 <ol>
 <li>Tarefa curta e rápida: modo Lightning. Trabalho completo: modo Pro. Não conhece os modos? Veja o <a href="../curso-minimax-completo-passo-a-passo/">curso de MiniMax completo</a>.</li>

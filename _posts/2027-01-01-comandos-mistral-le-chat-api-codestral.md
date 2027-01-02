@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Qual comando você vai testar primeiro na Mistral? Conta aí 👇'
-image: /assets/og/comandos-mistral-le-chat-api-codestral-v5-stories.jpg
+image: /assets/og/comandos-mistral-le-chat-api-codestral-v6-stories.jpg
 relacionados:
 - href: ../curso-mistral-completo-passo-a-passo/
   titulo: Curso de Mistral completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Claude completo
 ---
 <p><b>Resposta direta:</b> a Mistral não vive de comando secreto com barra. O que funciona de verdade são prompts bem montados no Le Chat e, para quem programa, chamadas reais à API oficial. Aqui você copia, adapta e usa — sem atalho inventado.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-mistral-le-chat-api-codestral-v5.svg" alt="Arte Comandos da Mistral: prompts do Le Chat, API e Codestral para copiar" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-mistral-le-chat-api-codestral-v6.svg" alt="Arte Comandos da Mistral: prompts do Le Chat, API e Codestral para copiar" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Parte 1 — Prompts prontos para o Le Chat</h2>
 <p>Abra <b>chat.mistral.ai</b>, cole um comando por vez e troque o que está entre colchetes:</p>

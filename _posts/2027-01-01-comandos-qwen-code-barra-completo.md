@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 12
 pergunta: 'Qual comando com barra você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-qwen-code-barra-completo-v5-stories.jpg
+image: /assets/og/comandos-qwen-code-barra-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-qwen-completo-passo-a-passo/
   titulo: Curso de Qwen completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos secretos do Claude com barra /
 ---
 <p><b>Resposta direta:</b> os comandos com barra <b>/</b> são os atalhos do <b>Qwen Code</b>, a versão do Qwen para programar no computador, feita pela equipe Qwen da Alibaba. Você digita <b>/</b> no começo da mensagem e controla sessão, modelo, contexto e ferramentas sem sair da conversa. Além da barra, existem dois atalhos irmãos: <b>@arquivo</b> para trazer um arquivo para a conversa e <b>!comando</b> para rodar comando do sistema. Aqui está a lista real, explicada em linguagem simples.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-qwen-code-barra-completo-v5.svg" alt="Arte Comandos Secretos do Qwen: /help, /clear, /compress, /model, /plan, /context, /resume, /rewind, /agents e /mcp explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-qwen-code-barra-completo-v6.svg" alt="Arte Comandos Secretos do Qwen: /help, /clear, /compress, /model, /plan, /context, /resume, /rewind, /agents e /mcp explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Antes de tudo: onde a barra funciona</h2>
 <ol>

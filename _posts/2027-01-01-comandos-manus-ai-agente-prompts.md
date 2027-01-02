@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Qual tarefa você mandaria o Manus fazer hoje? Conta aí 👇'
-image: /assets/og/comandos-manus-ai-agente-prompts-v5-stories.jpg
+image: /assets/og/comandos-manus-ai-agente-prompts-v6-stories.jpg
 relacionados:
 - href: ../curso-manus-ai-completo-passo-a-passo/
   titulo: Curso de Manus AI completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos secretos do Claude
 ---
 <p><b>Resposta direta:</b> no Manus, comando não é atalho secreto: é um pedido completo, com objetivo, escopo, formato e regra de pronto. Você escreve uma vez, ele executa vários passos. Aqui estão os pedidos prontos para copiar e adaptar.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-manus-ai-agente-prompts-v5.svg" alt="Arte Comandos do Manus AI: pedidos prontos para o agente executar por você" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-manus-ai-agente-prompts-v6.svg" alt="Arte Comandos do Manus AI: pedidos prontos para o agente executar por você" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Como comandar, passo a passo</h2>
 <ol>
