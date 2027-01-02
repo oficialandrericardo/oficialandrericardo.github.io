@@ -12,7 +12,7 @@ pergunta: 'Você já testou a Mistral ou só conhecia as IAs mais famosas? Conta
 image: /assets/og/curso-mistral-completo-passo-a-passo-v5-stories.jpg
 relacionados:
 - href: ../comandos-mistral-le-chat-api-codestral/
-  titulo: Comandos da Mistral: Le Chat, API e Codestral
+  titulo: 'Comandos da Mistral: Le Chat, API e Codestral'
 - href: ../curso-claude-completo-passo-a-passo/
   titulo: Curso de Claude completo
 - href: ../whatsapp-7-segredos-que-brasileiro-nao-usa/
