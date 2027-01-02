@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já testou o MiniMax ou o Hailuo? Conta aí 👇'
-image: /assets/og/curso-minimax-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-minimax-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-minimax-completo-copiar-colar/
   titulo: Comandos do MiniMax prontos para copiar e colar
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de GLM completo passo a passo
 ---
 <p><b>Resposta direta:</b> a MiniMax tem duas frentes que você usa pelo navegador: o <b>MiniMax Agent</b>, um agente de IA que pesquisa, planeja e entrega trabalho pronto (relatório, apresentação, página), e o <b>Hailuo</b>, o gerador de vídeo da mesma empresa. Neste curso completo e gratuito, você aprende os dois do zero, só com o celular.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-minimax-completo-passo-a-passo-v5.svg" alt="Arte Curso MiniMax Completo: agente Lightning e Pro, pesquisa, relatórios, vídeo com Hailuo e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-minimax-completo-passo-a-passo-v6.svg" alt="Arte Curso MiniMax Completo: agente Lightning e Pro, pesquisa, relatórios, vídeo com Hailuo e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 <h2>Aula 1 — Comece do zero, grátis</h2>
 <ol>
 <li>Abra o navegador e entre no endereço oficial do agente: <b>agent.minimax.io</b>. Confira letra por letra antes de digitar qualquer dado.</li>

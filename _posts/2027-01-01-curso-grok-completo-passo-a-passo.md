@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já testou o DeepSearch do Grok ou vai ser a primeira vez? Conta aí 👇'
-image: /assets/og/curso-grok-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-grok-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-grok-modos-completo/
   titulo: Comandos e modos do Grok completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Claude completo passo a passo
 ---
 <p><b>Resposta direta:</b> o Grok é o assistente de IA da xAI, empresa do Elon Musk. Ele conversa, pesquisa na web e nas postagens do X em tempo real com o <b>DeepSearch</b>, pensa fundo no modo <b>Think</b>, cria e edita <b>imagem e vídeo</b> e conversa por <b>voz</b>. Dá para começar no aplicativo oficial ou dentro do X. Neste curso você aprende o caminho completo, sem pagar nada para começar a testar o básico.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-grok-completo-passo-a-passo-v5.svg" alt="Arte Curso de Grok Completo: comece grátis, DeepSearch, modo Think, imagem e vídeo, voz e câmera." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-grok-completo-passo-a-passo-v6.svg" alt="Arte Curso de Grok Completo: comece grátis, DeepSearch, modo Think, imagem e vídeo, voz e câmera." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Começar do jeito certo</h2>
 <ol>

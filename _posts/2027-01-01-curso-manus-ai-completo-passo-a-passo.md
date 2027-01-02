@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 10
 pergunta: 'Você delegaria uma tarefa inteira para um agente de IA? Conta aí 👇'
-image: /assets/og/curso-manus-ai-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-manus-ai-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-manus-ai-agente-prompts/
   titulo: Comandos do Manus AI
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Claude completo
 ---
 <p><b>Resposta direta:</b> o Manus não é só um chat que responde. Ele é um agente: você descreve o resultado que quer, ele planeja os passos, pesquisa, usa um computador na nuvem e entrega o trabalho pronto, como relatório, planilha, slides ou página. Neste curso completo, você aprende a delegar sem perder o controle e sem gastar crédito à toa.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-manus-ai-completo-passo-a-passo-v5.svg" alt="Arte Curso de Manus AI completo: passo a passo do agente que executa a tarefa" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-manus-ai-completo-passo-a-passo-v6.svg" alt="Arte Curso de Manus AI completo: passo a passo do agente que executa a tarefa" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Acesso real, sem cair em cópia</h2>
 <ol>

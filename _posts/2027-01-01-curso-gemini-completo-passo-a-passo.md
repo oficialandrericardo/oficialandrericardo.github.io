@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já criou um Gem seu ou vai criar o primeiro agora? Conta aí 👇'
-image: /assets/og/curso-gemini-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-gemini-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-gemini-barra-completo/
   titulo: Comandos do Gemini com barra / completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Claude completo passo a passo
 ---
 <p><b>Resposta direta:</b> o Gemini é o assistente de IA do Google. Ele conversa, pesquisa com o <b>Deep Research</b>, cria <b>imagem e vídeo</b>, monta assistentes próprios chamados <b>Gems</b> e se conecta aos <b>apps do Google</b> que você já usa. Dá para começar <b>grátis</b> no celular Android, no aplicativo ou no navegador com sua conta Google. Neste curso você aprende o caminho completo.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-gemini-completo-passo-a-passo-v5.svg" alt="Arte Curso de Gemini Completo: comece grátis, Gems, Deep Research, imagem e vídeo, apps do Google." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-gemini-completo-passo-a-passo-v6.svg" alt="Arte Curso de Gemini Completo: comece grátis, Gems, Deep Research, imagem e vídeo, apps do Google." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Começar grátis do jeito certo</h2>
 <ol>

@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já conhecia o Kimi? Conta aí 👇'
-image: /assets/og/curso-kimi-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-kimi-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-kimi-completo-copiar-colar/
   titulo: Comandos do Kimi prontos para copiar e colar
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de GLM completo passo a passo
 ---
 <p><b>Resposta direta:</b> o Kimi é o assistente de inteligência artificial da Moonshot AI. Ele conversa, pesquisa na web, lê documentos longos e, no modo Agent, entrega trabalho pronto: slides, documentos, planilhas, relatórios e até páginas simples. Neste curso completo e gratuito, você aprende do zero ao uso avançado, só com o celular.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-kimi-completo-passo-a-passo-v5.svg" alt="Arte Curso Kimi Completo: comece grátis, modos Instant, Thinking e Agent, slides, documentos e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-kimi-completo-passo-a-passo-v6.svg" alt="Arte Curso Kimi Completo: comece grátis, modos Instant, Thinking e Agent, slides, documentos e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 <h2>Aula 1 — Comece do zero, grátis</h2>
 <ol>
 <li>Abra o navegador do celular e entre no site oficial <b>kimi.com</b>. Confira o endereço letra por letra antes de digitar qualquer dado — site parecido pedindo pagamento ou código é golpe.</li>

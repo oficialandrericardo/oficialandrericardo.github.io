@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já conhecia o GLM da Zhipu? Conta aí 👇'
-image: /assets/og/curso-glm-zhipu-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-glm-zhipu-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-glm-zhipu-completo-copiar-colar/
   titulo: Comandos do GLM prontos para copiar e colar
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de MiniMax completo passo a passo
 ---
 <p><b>Resposta direta:</b> o GLM é a família de modelos de inteligência artificial da Zhipu AI, empresa chinesa de tecnologia. Você usa pelo navegador no <b>chat.z.ai</b>: conversa, escreve, analisa dados e arquivos, cria slides, monta páginas e ajuda com código — dá para começar grátis, só com o celular. Neste curso completo você aprende do zero ao uso avançado.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-glm-zhipu-completo-passo-a-passo-v5.svg" alt="Arte Curso GLM Completo: comece grátis no chat.z.ai, escrita, dados, slides, sites e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-glm-zhipu-completo-passo-a-passo-v6.svg" alt="Arte Curso GLM Completo: comece grátis no chat.z.ai, escrita, dados, slides, sites e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 <h2>Aula 1 — Comece do zero, grátis</h2>
 <ol>
 <li>Abra o navegador e entre no endereço oficial <b>chat.z.ai</b>. Confira letra por letra — site parecido pedindo pagamento ou código é golpe.</li>
