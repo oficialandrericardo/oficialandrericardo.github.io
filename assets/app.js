@@ -248,3 +248,16 @@ if('serviceWorker' in navigator){const s=document.currentScript;if(s&&s.dataset.
     if(ligado)conferirNova(false);
   }
 })();
+
+/* Card inteiro clicável (02/01): título, descrição, imagem e Ler e fazer abrem a matéria.
+   Botões discretos dentro do card (salvar etc.) não abrem. */
+document.addEventListener('click',function(e){
+  var card=e.target.closest?e.target.closest('.card'):null;
+  if(!card)return;
+  if(e.target.closest('button,input,select,textarea,label,[data-salvar]'))return;
+  if(e.target.closest('a'))return;
+  var sel=window.getSelection&&window.getSelection();
+  if(sel&&String(sel).trim())return;
+  var link=card.querySelector('a.ler')||card.querySelector('h2 a');
+  if(link&&link.href)location.href=link.href;
+});

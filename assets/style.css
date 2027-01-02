@@ -61,3 +61,5 @@ input,textarea,select{background:#000!important;color:#e6e8eb!important;caret-co
 .busca-caixa input{width:100%;min-height:48px;border-radius:12px;padding:12px;font:inherit}
 .progresso-leitura{position:fixed;top:60px;left:0;height:2px;background:#22d3ee;width:0;z-index:49}
 .aviso-nova .btn-discreto{margin-top:6px}
+
+.card{cursor:pointer}
