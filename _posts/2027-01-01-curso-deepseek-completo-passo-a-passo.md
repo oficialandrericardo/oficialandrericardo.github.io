@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já usou o DeepThink ou só o chat normal? Conta aí 👇'
-image: /assets/og/curso-deepseek-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-deepseek-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-deepseek-botoes-deepthink-search-completo/
   titulo: Comandos do DeepSeek — DeepThink e Search explicados
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Muse (Meta AI) completo passo a passo
 ---
 <p><b>Resposta direta:</b> o <b>DeepSeek</b> é uma inteligência artificial gratuita que funciona no navegador, em <b>chat.deepseek.com</b>, e nos aplicativos para Android e iPhone. Você escreve em português e decide, a cada pergunta, se liga dois botões: o <b>DeepThink</b>, que faz a IA pensar passo a passo antes de responder, e o <b>Search</b>, que busca na web informações atuais. Neste curso você aprende tudo, do primeiro acesso aos pedidos avançados, sem pagar nada.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-deepseek-completo-passo-a-passo-v5.svg" alt="Arte Curso de DeepSeek Completo: conta e primeiro uso, botão DeepThink, botão Search, arquivos e fotos e pedidos que funcionam." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-deepseek-completo-passo-a-passo-v6.svg" alt="Arte Curso de DeepSeek Completo: conta e primeiro uso, botão DeepThink, botão Search, arquivos e fotos e pedidos que funcionam." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Começar do zero (5 minutos)</h2>
 <ol>

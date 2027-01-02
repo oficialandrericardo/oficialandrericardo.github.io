@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 11
 pergunta: 'Qual comando com barra você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-secretos-claude-barra-completo-v5-stories.jpg
+image: /assets/og/comandos-secretos-claude-barra-completo-v6-stories.jpg
 relacionados:
 - href: ../curso-claude-completo-passo-a-passo/
   titulo: Curso de Claude completo passo a passo
@@ -19,7 +19,7 @@ relacionados:
   titulo: 15 previsões do chefe da IA da Microsoft para 2027
 ---
 <p><b>Resposta direta:</b> os comandos com barra <b>/</b> são atalhos do <b>Claude Code</b>, a versão do Claude para programar e trabalhar em projetos no computador. Você digita <b>/</b> no começo da mensagem e aparece a lista de comandos disponíveis para você. Não é truque escondido: é o painel de controle da conversa. Quem domina a barra trabalha mais rápido, gasta menos e não se perde em conversa longa.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-secretos-claude-barra-completo-v5.svg" alt="Arte Comandos Secretos do Claude: /help, /clear, /compact, /model, /plan e /context explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-secretos-claude-barra-completo-v6.svg" alt="Arte Comandos Secretos do Claude: /help, /clear, /compact, /model, /plan e /context explicados." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — a lista completa está no texto.</figcaption></figure>
 
 <h2>Antes de tudo: onde a barra funciona</h2>
 <ol>

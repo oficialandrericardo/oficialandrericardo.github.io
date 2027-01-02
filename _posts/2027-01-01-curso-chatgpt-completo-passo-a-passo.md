@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já usa o ChatGPT todo dia ou vai começar agora? Conta aí 👇'
-image: /assets/og/curso-chatgpt-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-chatgpt-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-gpt-chatgpt-codex-completo/
   titulo: Comandos do GPT e do Codex completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Gemini completo passo a passo
 ---
 <p><b>Resposta direta:</b> o ChatGPT é o assistente de IA da OpenAI. Você conversa por texto ou voz, pede texto, resumo, plano, imagem, código e ajuda para estudar e trabalhar. Dá para começar <b>grátis</b> no celular ou no navegador, sem instalar nada estranho. Neste curso você aprende o caminho completo: conta, prompt bom, memória, GPTs, Projetos, imagem, voz e segurança.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-chatgpt-completo-passo-a-passo-v5.svg" alt="Arte Curso de ChatGPT Completo: comece grátis, prompts que funcionam, GPTs e Projetos, imagem e voz, segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-chatgpt-completo-passo-a-passo-v6.svg" alt="Arte Curso de ChatGPT Completo: comece grátis, prompts que funcionam, GPTs e Projetos, imagem e voz, segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Começar grátis do jeito certo</h2>
 <ol>

@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já usa o Claude para estudar ou trabalhar? Conta aí 👇'
-image: /assets/og/curso-claude-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-claude-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../25-perguntas-musk-entrevista-emprego/
   titulo: 25 perguntas do Musk na entrevista de emprego
@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 segredos do WhatsApp que brasileiro não usa
 ---
 <p><b>Resposta direta:</b> o Claude é um assistente de inteligência artificial da Anthropic que conversa, escreve, resume, explica, programa e ajuda você a organizar ideias. Neste curso completo e gratuito, você aprende do zero ao uso avançado, só com o celular, sem precisar pagar para começar e sem entregar senha, código ou dado sensível para ninguém.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-claude-completo-passo-a-passo-v5.svg" alt="Arte Curso de Claude Completo: comece grátis, prompts que funcionam, projetos, artefatos e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-claude-completo-passo-a-passo-v6.svg" alt="Arte Curso de Claude Completo: comece grátis, prompts que funcionam, projetos, artefatos e segurança." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Comece do zero, grátis</h2>
 <ol>

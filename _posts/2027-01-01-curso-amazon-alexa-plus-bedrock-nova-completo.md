@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 10
 pergunta: 'Você tem Echo em casa ou quer conhecer a Alexa+? Conta aí 👇'
-image: /assets/og/curso-amazon-alexa-plus-bedrock-nova-completo-v5-stories.jpg
+image: /assets/og/curso-amazon-alexa-plus-bedrock-nova-completo-v6-stories.jpg
 relacionados:
 - href: ../comandos-amazon-alexa-bedrock-nova/
   titulo: Comandos da Alexa, Bedrock e Nova
@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 segredos do WhatsApp
 ---
 <p><b>Resposta direta:</b> a IA da Amazon tem três frentes que você precisa separar. A <b>Alexa</b> é a assistente de voz da sua casa. A <b>Alexa+</b> é a versão turbinada com IA generativa, em liberação gradual no Brasil. O <b>Amazon Bedrock</b> é a plataforma da AWS para empresas e programadores usarem modelos de IA, incluindo os <b>modelos Nova</b>, da própria Amazon. Neste curso, você aprende cada uma no seu lugar, sem misturar tudo.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-amazon-alexa-plus-bedrock-nova-completo-v5.svg" alt="Arte Curso de Amazon Alexa+, Bedrock e Nova completo: passo a passo para você" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-amazon-alexa-plus-bedrock-nova-completo-v6.svg" alt="Arte Curso de Amazon Alexa+, Bedrock e Nova completo: passo a passo para você" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Alexa em casa, do zero</h2>
 <ol>

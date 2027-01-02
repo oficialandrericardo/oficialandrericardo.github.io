@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Você usaria uma IA japonesa no seu trabalho? Conta aí 👇'
-image: /assets/og/comandos-sakana-ai-fugu-namazu-marlin-v5-stories.jpg
+image: /assets/og/comandos-sakana-ai-fugu-namazu-marlin-v6-stories.jpg
 relacionados:
 - href: ../curso-sakana-ai-completo-passo-a-passo/
   titulo: Curso de Sakana AI completo
@@ -19,7 +19,7 @@ relacionados:
   titulo: Comandos da Mistral
 ---
 <p><b>Resposta direta:</b> a Sakana AI não tem comando secreto de barra para o público. O uso real é de dois tipos: pedido bem montado, quando você tem acesso a um produto dela, e chamada de API, para programador com chave aprovada no console oficial. Aqui está o caminho honesto, sem atalho inventado.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-sakana-ai-fugu-namazu-marlin-v5.svg" alt="Arte Comandos da Sakana AI: pedidos para Fugu, Namazu e Marlin e chamada de API real" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/comandos-sakana-ai-fugu-namazu-marlin-v6.svg" alt="Arte Comandos da Sakana AI: pedidos para Fugu, Namazu e Marlin e chamada de API real" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Parte 1 — Acesso antes do comando</h2>
 <ol>
