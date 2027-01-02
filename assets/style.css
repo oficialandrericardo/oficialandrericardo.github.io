@@ -37,3 +37,27 @@ input,textarea,select{background:#000!important;color:#e6e8eb!important;caret-co
 .para-voce strong{color:#22d3ee}
 .para-voce button{display:inline-flex;min-height:44px;align-items:center;margin:8px 8px 0 0;padding:0 16px;border-radius:999px;border:1px solid #22d3ee;background:#000;color:#22d3ee;font-weight:700}
 .gosto{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid #22d3ee;border-radius:999px;color:#22d3ee;font-size:11px;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle}
+
+/* Botoes discretos: pequenos e elegantes, toque facil (44px), sem competir com a materia */
+.btn-discreto{display:inline-flex;align-items:center;min-height:44px;padding:5px 12px;border:1px solid #2a2a2a;border-radius:999px;background:transparent;color:#9aa0a6;font-size:13px;font-weight:600;line-height:1.2}
+.btn-discreto:active,.btn-discreto.salvo{color:#22d3ee;border-color:#164e63}
+.card-acoes{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:.2em 0 0}
+.card-acoes .ler{min-height:44px}
+.acoes-materia{margin:0 0 10px}
+.mini-secao{border:1px solid #1f1f1f;border-radius:14px;padding:12px 14px;margin:0 0 14px;background:#050505}
+.mini-secao h2{font-size:17px;margin:0 0 8px;color:#e6e8eb}
+.mini-secao p{margin:.35em 0;color:#c4c9d1;font-size:15px}
+.lista-mini{list-style:none;padding:0;margin:0}
+.lista-mini li{margin:0;border-top:1px solid #1a1a1a}
+.lista-mini li:first-child{border-top:0}
+.lista-mini a{display:flex;align-items:center;min-height:44px;padding:6px 0;color:#e6e8eb;text-decoration:none;font-size:15px;line-height:1.35}
+.lista-mini a:active{color:#22d3ee}
+.relacionadas{margin-top:34px}
+.relacionadas h2{font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:5px 12px;border:1px solid #2a2a2a;border-radius:999px;background:transparent;color:#9aa0a6;font-size:13px;font-weight:600;text-decoration:none;margin:0 6px 6px 0}
+.chip:active{color:#22d3ee;border-color:#164e63}
+.sug-titulo{color:#9aa0a6;font-size:13px;margin:8px 0 6px}
+.busca-caixa input{width:100%;min-height:48px;border-radius:12px;padding:12px;font:inherit}
+.progresso-leitura{position:fixed;top:60px;left:0;height:2px;background:#22d3ee;width:0;z-index:49}
+.aviso-nova .btn-discreto{margin-top:6px}
