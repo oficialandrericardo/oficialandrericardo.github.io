@@ -9,7 +9,7 @@ categoria: Celular e Economia
 badge: CELULAR MAIS CARO
 minutos: 5
 pergunta: 'Você pretende trocar de celular em 2027 ou vai segurar o seu mais um tempo? Conta aí 👇'
-image: /assets/og/celular-mais-caro-2027-google-subiu-preco-como-economizar-v16-stories.jpg
+image: /assets/og/celular-mais-caro-2027-google-subiu-preco-como-economizar-v19-stories.jpg
 relacionados:
 - href: ../whatsapp-lotado-liberar-espaco-sem-perder-conversa/
   titulo: WhatsApp lotado — liberar espaço sem perder conversa
@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 ajustes no celular para começar o ano
 ---
 <p><b>Resposta direta:</b> o celular ficou mais caro já na virada do ano. Em <b>01/01/2027</b>, o Google subiu o preço de <b>9 das 11 versões do Pixel 11</b> na loja oficial, sem anúncio nenhum: os aumentos vão de <b>US$ 80 a US$ 350</b>, e os maiores caíram justamente nas versões com mais memória — o Pixel 11 Pro de 1 TB saltou de US$ 1.449 para US$ 1.799, cerca de 24% a mais pelo mesmo aparelho. Só duas versões ficaram no preço antigo. O motivo apontado por quem acompanha o mercado é a <b>escassez de chips de memória</b>, disputados pelos servidores de inteligência artificial. E isso não é só lá fora: a consultoria <b>IDC prevê que o preço médio do celular no Brasil chegue a R$ 2.737 em 2027</b>, alta de 48% sobre 2025, segundo reportagens de dezembro de 2026. A boa notícia: dá para se defender. O passo a passo está logo abaixo.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/celular-mais-caro-2027-google-subiu-preco-como-economizar-v16.svg" alt="Arte Celular mais caro em 2027: celular holográfico transparente com gráfico de preço subindo e etiqueta em reais, e os passos confira o espaço usado, pague só pela memória certa e compare antes de gastar." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo para economizar está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/celular-mais-caro-2027-google-subiu-preco-como-economizar-v19.svg" alt="Arte Celular mais caro em 2027: celular transparente holográfico em arte estilo game neon, com gráfico de preço subindo e etiqueta em reais, e os passos confira o espaço usado, pague só pela memória certa e compare antes de gastar." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo para economizar está no texto.</figcaption></figure>
 
 <h2>O que aconteceu, sem boato</h2>
 <ul>
