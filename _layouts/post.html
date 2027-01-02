@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article>
+<article data-tema="{{ page.categoria | slugify }}" data-tema-nome="{{ page.categoria }}">
 <p class="selo">{{ page.categoria }}{% if page.badge %} · {{ page.badge }}{% endif %}{% if page.minutos %} · {{ page.minutos }} min de leitura{% endif %}</p>
 <h1>{{ page.title }}</h1>
 <p class="meta">Andre Ricardo · @oficialandrericardo · {{ page.date | date: "%d/%m/%Y" }}</p>

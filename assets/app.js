@@ -48,3 +48,51 @@ aulas.forEach(a=>a.addEventListener('change',()=>{feitas=a.checked?[...new Set([
 try{localStorage.setItem('mini-curso',JSON.stringify(feitas))}catch(e){}marca()}));marca()}
 /* Service worker leve: network-first, nao segura versao velha */
 if('serviceWorker' in navigator){const s=document.currentScript;if(s&&s.dataset.sw)navigator.serviceWorker.register(s.dataset.sw).catch(()=>{})}
+
+/* Personalizacao local: aprende so neste aparelho (localStorage), nada sai daqui.
+   Le materia -> tema ganha ponto. Home -> tema preferido sobe, novidades a um toque. */
+(function(){
+  var CHAVE='gostos-temas', MODO='ordem-home';
+  function ler(){try{return JSON.parse(localStorage.getItem(CHAVE)||'{}')}catch(e){return{}}}
+  function salvar(g){try{localStorage.setItem(CHAVE,JSON.stringify(g))}catch(e){}}
+  var artigo=document.querySelector('article[data-tema]');
+  if(artigo&&artigo.dataset.tema){
+    var g=ler(),t=artigo.dataset.tema;
+    g[t]=g[t]||{n:0,nome:artigo.dataset.temaNome||t};
+    g[t].n=Math.min(50,(g[t].n||0)+1); g[t].nome=artigo.dataset.temaNome||g[t].nome; g[t].ultima=Date.now();
+    salvar(g); return;
+  }
+  var lista=document.getElementById('lista-materias'),aviso=document.getElementById('para-voce');
+  if(!lista||!aviso)return;
+  var cards=[].slice.call(lista.querySelectorAll('.card[data-tema]'));
+  if(!cards.length)return;
+  var gostos=ler(),temas=Object.keys(gostos).filter(function(t){return gostos[t]&&gostos[t].n>0});
+  if(!temas.length)return;
+  var original=cards.slice();
+  var modo='para-voce'; try{modo=localStorage.getItem(MODO)||'para-voce'}catch(e){}
+  function pontos(c){var x=gostos[c.dataset.tema];return x?x.n:0}
+  function aplicar(){
+    var ordem=original.slice();
+    cards.forEach(function(c){var s=c.querySelector('.gosto');if(s)s.remove()});
+    if(modo==='para-voce'){
+      ordem.sort(function(a,b){return pontos(b)-pontos(a)||original.indexOf(a)-original.indexOf(b)});
+      ordem.forEach(function(c){if(pontos(c)>0){var s=document.createElement('span');s.className='gosto';s.textContent='Do seu gosto';var selo=c.querySelector('.selo');if(selo)selo.appendChild(s)}});
+    }
+    ordem.forEach(function(c){lista.appendChild(c)});
+    var top=temas.slice().sort(function(a,b){return gostos[b].n-gostos[a].n}).slice(0,3)
+      .map(function(t){return gostos[t].nome||t}).join(', ');
+    aviso.innerHTML='';
+    var txt=document.createElement('span');
+    txt.innerHTML=modo==='para-voce'
+      ? '✨ <strong>Para você:</strong> '+top+' sobe primeiro, pelo que você lê aqui. Só neste aparelho, sem conta.'
+      : '🆕 <strong>Novidades primeiro.</strong> Seus temas ('+top+') continuam guardados só neste aparelho.';
+    var btn=document.createElement('button');btn.type='button';
+    btn.textContent=modo==='para-voce'?'Ver novidades primeiro':'Ver do meu gosto primeiro';
+    btn.addEventListener('click',function(){modo=modo==='para-voce'?'novidades':'para-voce';
+      try{localStorage.setItem(MODO,modo)}catch(e){} aplicar();
+      lista.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+    aviso.appendChild(txt);aviso.appendChild(document.createElement('br'));aviso.appendChild(btn);
+    aviso.hidden=false;
+  }
+  aplicar();
+})();

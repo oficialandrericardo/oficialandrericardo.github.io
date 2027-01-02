@@ -7,4 +7,7 @@ image: https://oficialandrericardo.github.io/assets/og/home-v6-stories.jpg
 ---
 <p class="saudacao" id="saudacao"></p>
 <h1>Notícias quentes e passo a passo útil</h1>
-{% for post in site.posts %}<article class="card"><p class="selo">{{ post.categoria }} · {{ post.badge }} · {{ post.minutos }} min</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><p class="meta">Andre Ricardo · {{ post.date | date: "%d/%m/%Y" }}</p><a class="ler" href="{{ post.url | relative_url }}">Ler e fazer →</a></article>{% endfor %}
+<p class="para-voce" id="para-voce" hidden></p>
+<section id="lista-materias" aria-label="Matérias">
+{% for post in site.posts %}<article class="card" data-tema="{{ post.categoria | slugify }}" data-tema-nome="{{ post.categoria }}"><p class="selo">{{ post.categoria }} · {{ post.badge }} · {{ post.minutos }} min</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description }}</p><p class="meta">Andre Ricardo · {{ post.date | date: "%d/%m/%Y" }}</p><a class="ler" href="{{ post.url | relative_url }}">Ler e fazer →</a></article>{% endfor %}
+</section>
