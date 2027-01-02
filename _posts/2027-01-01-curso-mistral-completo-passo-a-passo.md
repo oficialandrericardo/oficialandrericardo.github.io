@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 10
 pergunta: 'Você já testou a Mistral ou só conhecia as IAs mais famosas? Conta aí 👇'
-image: /assets/og/curso-mistral-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-mistral-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-mistral-le-chat-api-codestral/
   titulo: 'Comandos da Mistral: Le Chat, API e Codestral'
@@ -19,7 +19,7 @@ relacionados:
   titulo: 7 segredos do WhatsApp
 ---
 <p><b>Resposta direta:</b> a Mistral é uma empresa francesa de inteligência artificial. Para você, o caminho simples é o assistente dela na web, o Le Chat: você conversa, escreve, resume, estuda e programa sem instalar nada pesado. Neste curso completo, você sai do zero, aprende a pedir do jeito certo e ainda entende quando vale usar a API, que é a porta para programadores.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-mistral-completo-passo-a-passo-v5.svg" alt="Arte Curso de Mistral completo: passo a passo grátis para usar no celular e no trabalho" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-mistral-completo-passo-a-passo-v6.svg" alt="Arte Curso de Mistral completo: passo a passo grátis para usar no celular e no trabalho" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Comece do zero, grátis</h2>
 <ol>

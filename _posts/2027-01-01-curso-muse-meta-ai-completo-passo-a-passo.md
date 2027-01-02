@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Qual tarefa você colocaria o Muse para fazer primeiro? Conta aí 👇'
-image: /assets/og/curso-muse-meta-ai-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-muse-meta-ai-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-muse-meta-ai-barra-completo/
   titulo: Comandos do Muse com barra / — lista completa
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Qwen completo passo a passo
 ---
 <p><b>Resposta direta:</b> o <b>Muse</b> é o agente pessoal de inteligência artificial da <b>Meta</b> (a dona do WhatsApp, do Instagram e do Facebook). Ele chegou ao Brasil em dezembro de 2026, em português, para maiores de 18 anos. A diferença para um chatbot comum é simples: em vez de só responder, ele <b>executa tarefas</b> — pesquisa, compara preços, organiza agenda e e-mail, acompanha metas e continua trabalhando mesmo com o aplicativo fechado, sempre pedindo a sua aprovação antes de comprar, reservar ou enviar algo em seu nome. Neste curso você aprende do zero, passo a passo.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-muse-meta-ai-completo-passo-a-passo-v5.svg" alt="Arte Curso de Muse Meta AI: começar do zero, pedir do jeito certo, conectar contas, metas e lembretes e compras com aprovação." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-muse-meta-ai-completo-passo-a-passo-v6.svg" alt="Arte Curso de Muse Meta AI: começar do zero, pedir do jeito certo, conectar contas, metas e lembretes e compras com aprovação." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Muse ou Meta AI: qual é qual?</h2>
 <ul>

@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você criaria imagem, vídeo ou site primeiro no Qwen? Conta aí 👇'
-image: /assets/og/curso-qwen-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-qwen-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-qwen-code-barra-completo/
   titulo: Comandos do Qwen Code com barra / — lista completa
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Muse (Meta AI) completo passo a passo
 ---
 <p><b>Resposta direta:</b> o <b>Qwen</b> é a inteligência artificial da <b>Alibaba</b>, gratuita em <b>chat.qwen.ai</b> e nos aplicativos para celular e computador. Além de conversar em português, ele pesquisa na web, faz pesquisa aprofundada com relatório, gera e edita <b>imagem</b>, gera <b>vídeo</b>, monta <b>slides</b> e cria <b>página web</b> a partir de uma descrição. Neste curso você aprende tudo passo a passo, do primeiro acesso à criação completa.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-qwen-completo-passo-a-passo-v5.svg" alt="Arte Curso de Qwen Completo: começar do zero, Thinking e Search, Deep Research, imagem, vídeo, slides, Web Dev e Artifacts." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-qwen-completo-passo-a-passo-v6.svg" alt="Arte Curso de Qwen Completo: começar do zero, Thinking e Search, Deep Research, imagem, vídeo, slides, Web Dev e Artifacts." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o curso completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Começar do zero (5 minutos)</h2>
 <ol>

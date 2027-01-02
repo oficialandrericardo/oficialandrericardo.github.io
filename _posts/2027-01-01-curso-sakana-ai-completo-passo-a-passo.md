@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 10
 pergunta: 'Você já tinha ouvido falar da Sakana AI do Japão? Conta aí 👇'
-image: /assets/og/curso-sakana-ai-completo-passo-a-passo-v5-stories.jpg
+image: /assets/og/curso-sakana-ai-completo-passo-a-passo-v6-stories.jpg
 relacionados:
 - href: ../comandos-sakana-ai-fugu-namazu-marlin/
   titulo: Comandos da Sakana AI
@@ -19,7 +19,7 @@ relacionados:
   titulo: Curso de Mistral completo
 ---
 <p><b>Resposta direta:</b> a Sakana AI é um laboratório de inteligência artificial de Tóquio, no Japão. Ela não é um aplicativo popular de conversa para o público brasileiro como os chats famosos. O trabalho dela é juntar e coordenar modelos, criar modelo especializado em japonês e vender acesso principalmente para empresas e programadores. Neste curso, você entende cada produto e o acesso real, sem promessa falsa de “grátis ilimitado”.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-sakana-ai-completo-passo-a-passo-v5.svg" alt="Arte Curso de Sakana AI completo: Fugu, Namazu e Marlin sem cair em promessa falsa" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/curso-sakana-ai-completo-passo-a-passo-v6.svg" alt="Arte Curso de Sakana AI completo: Fugu, Namazu e Marlin sem cair em promessa falsa" width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>Aula 1 — Quem é a Sakana</h2>
 <p>“Sakana” significa peixe em japonês, e a ideia da empresa é parecida com um cardume: em vez de depender de um modelo gigante sozinho, vários modelos trabalham juntos, cada um cuidando da parte em que é melhor, com um coordenador organizando o resultado. É pesquisa de ponta virando produto para empresa.</p>
